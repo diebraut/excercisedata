@@ -1,0 +1,2412 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen hideAuthorByQuestion="true" name="beruehmte_bilder_100" sequentiell="true" umgekehrt="false">
+        <MainÜbungsliste>
+            <FrageText>Wer malte [FrageSubjekt] </FrageText>
+            <FrageTextUmgekehrt/>
+            <Übung nummer="1">
+                <FrageSubjekt>Mona Lisa (1503)</FrageSubjekt>
+                <AntwortSubjekt>Leonardo da Vinci (1452-1519)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Mona Lisa (1503).png</ImagefileFrage>
+                <ImagefileAntwort>Leonardo da Vinci (1452-1519).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Mona_Lisa</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Leonardo_da_Vinci</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Leonardo_da_Vinci" class="extiw" title="w:en:Leonardo da Vinci">&lt;span title="Italian Renaissance polymath (1452−1519)">Leonardo da Vinci&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Leonardo_da_Vinci" class="extiw" title="w:en:Leonardo da Vinci">&lt;span title="Italian Renaissance polymath (1452−1519)">Leonardo da Vinci&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Sternennacht (1889)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Sternennacht (1889).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Sternennacht</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt>97,329,0,149,0|113,344,0,47,0</ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Self-portrait_-_Vincent_van_Gogh.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt>163.58,187.69,44,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Das letzte Abendmahl (1498)</FrageSubjekt>
+                <AntwortSubjekt>Leonardo da Vinci (1452-1519)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das letzte Abendmahl (1498).png</ImagefileFrage>
+                <ImagefileAntwort>Leonardo da Vinci (1452-1519).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Abendmahl_(Leonardo_da_Vinci)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Leonardo_da_Vinci</InfoURLAntwort>
+                <ImageFrageAuthor>Paris Orlando[//commons.wikimedia.org/wiki/User:IamAlwaysHere]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Leonardo_da_Vinci" class="extiw" title="w:en:Leonardo da Vinci">&lt;span title="Italian Renaissance polymath (1452−1519)">Leonardo da Vinci&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Last_Supper_by_Leonardo_da_Vinci.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Die Erschaffung Adams (1512)</FrageSubjekt>
+                <AntwortSubjekt>Michelangelo (1475 - 1564)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Erschaffung Adams (1512).png</ImagefileFrage>
+                <ImagefileAntwort>Michelangelo (1475 - 1564).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Erschaffung_Adams</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Michelangelo</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Michelangelo" class="extiw" title="w:en:Michelangelo">&lt;span title="Italian artist and architect (1475–1564)">Michelangelo&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>Attributed to &lt;a href="https://en.wikipedia.org/wiki/en:Daniele_da_Volterra" class="extiw" title="w:en:Daniele da Volterra">&lt;span title="Italian painter (1509-1566)">Daniele da Volterra&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Creación_de_Adám.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Miguel_Ángel,_por_Daniele_da_Volterra_(detalle).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Die große Welle von Kanagawa (1831)</FrageSubjekt>
+                <AntwortSubjekt>Katsushika Hokusai (1760 - 1849)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die große Welle von Kanagawa (1831).png</ImagefileFrage>
+                <ImagefileAntwort>Katsushika Hokusai (1760 - 1849).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_große_Welle_vor_Kanagawa</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Katsushika_Hokusai</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Hokusai" class="extiw" title="w:en:Hokusai">&lt;span title="Japanese artist (1760-1849)">Katsushika Hokusai&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>missing name&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Thirty-Six_Views_of_Mount_Fuji-_The_Great_Wave_Off_the_Coast_of_Kanagawa_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Hokusai_as_an_old_man.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>241.25,145.76,57,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>146.09,-474.33,0,red,1.00|144.15,81.65,60,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Mädchen mit Perlenohrring (1665)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Mädchen mit Perlenohrring (1665).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Mädchen_mit_dem_Perlenohrring</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Jan_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Guernica (1937)</FrageSubjekt>
+                <AntwortSubjekt>Pablo Picasso (1881-1973)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Guernica (1937).png</ImagefileFrage>
+                <ImagefileAntwort>Pablo Picasso (1881-1973).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Guernica_(Gemälde)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pablo_Picasso</InfoURLAntwort>
+                <ImageFrageAuthor>Jules Verne Times Two[//commons.wikimedia.org/wiki/User:Julesvernex2]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;b>Argentina&lt;/b>. Revista &lt;i>&lt;b>Vea y Lea&lt;/b>&lt;/i>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Mural_del_"Guernica"_de_Picasso.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Der Kuss (1907–08)</FrageSubjekt>
+                <AntwortSubjekt>Gustav Klimt (1862 - 1918)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Kuss (1907–08).png</ImagefileFrage>
+                <ImagefileAntwort>Gustav Klimt (1862 - 1918).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Kuss_(Klimt)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustav_Klimt</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustav_Klimt" class="extiw" title="w:en:Gustav Klimt">&lt;span title="Austrian painter (1862–1918)">Gustav Klimt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Anton_Josef_Tr%C4%8Dka" class="extiw" title="w:en:Anton Josef Trčka">&lt;span title="Czech photographer (1893-1940)">Josef Anton Trčka&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Klimt.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Die Geburt der Venus (1486)</FrageSubjekt>
+                <AntwortSubjekt>Sandro Botticelli (1445-1510)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Geburt der Venus (1486).png</ImagefileFrage>
+                <ImagefileAntwort>Sandro Botticelli (1445-1510).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Geburt_der_Venus_(Botticelli)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Sandro_Botticelli</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Sandro_Botticelli" class="extiw" title="w:en:Sandro Botticelli">&lt;span title="Italian painter (1445–1510)">Sandro Botticelli&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Sandro_Botticelli" class="extiw" title="w:en:Sandro Botticelli">&lt;span title="Italian painter (1445–1510)">Sandro Botticelli&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_Self-portrait_ca_1475.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Der Schrei (1893)</FrageSubjekt>
+                <AntwortSubjekt>Edvard Munch (1863-1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Schrei (1893).png</ImagefileFrage>
+                <ImagefileAntwort>Edvard Munch (1863-1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Schrei</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Edvard_Munch</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Edvard_Munch" class="extiw" title="w:en:Edvard Munch">&lt;span title="Norwegian painter (1863–1944)">Edvard Munch&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Anders_Beer_Wilse" class="extiw" title="w:en:Anders Beer Wilse">&lt;span title="Norwegian photographer (1865–1949)">Anders Beer Wilse&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Edvard_Munch_1921.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Die Freiheit führt das Volk (1830)</FrageSubjekt>
+                <AntwortSubjekt>Eugène Delacroix (1798 - 1863)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Freiheit führt das Volk (1830).png</ImagefileFrage>
+                <ImagefileAntwort>Eugène Delacroix (1798 - 1863).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Freiheit_führt_das_Volk</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Eugène_Delacroix</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Eug%C3%A8ne_Delacroix" class="extiw" title="w:en:Eugène Delacroix">&lt;span title="French painter (1798–1863)">Eugène Delacroix&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Nadar" class="extiw" title="w:en:Nadar">&lt;span title="French photographer and balloonist (1820–1910)">Nadar&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Félix_Nadar_1820-1910_portraits_Eugène_Delacroix_restored.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Las Meninas (1656)</FrageSubjekt>
+                <AntwortSubjekt>Diego Velázquez (1599 - 1660)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Las Meninas (1656).png</ImagefileFrage>
+                <ImagefileAntwort>Diego Velázquez (1599 - 1660).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Las_Meninas</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Diego_Velázquez</InfoURLAntwort>
+                <ImageFrageAuthor>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Diego_Vel%C3%A1zquez" class="extiw" title="w:en:Diego Velázquez">&lt;span title="Spanish painter (1599-1660)">Diego Velázquez&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Las_Meninas_(1656),_by_Velazquez.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Diego_Velázquez_Autorretrato_45_x_38_cm_-_Colección_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>Das Mädchen mit dem roten Hut (ca. 1665)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Mädchen mit dem roten Hut (ca. 1665).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jan_Vermeer#Ausgewählte_Werke</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Jan_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>168,594,92,24,0,red,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt>Das Floß der Medusa (1819)</FrageSubjekt>
+                <AntwortSubjekt>Théodore Géricault (1791 - 1824)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Floß der Medusa (1819).png</ImagefileFrage>
+                <ImagefileAntwort>Théodore Géricault (1791 - 1824).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Floß_der_Medusa</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Théodore_Géricault</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Th%C3%A9odore_G%C3%A9ricault" class="extiw" title="w:en:Théodore Géricault">&lt;span title="French painter (1791–1824)">Théodore Géricault&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Alexandre-Marie_Colin" class="extiw" title="w:en:Alexandre-Marie Colin">&lt;span title="French painter (1798-1875)">Alexandre-Marie Colin&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Théodore_Géricault_by_Alexandre_Colin_1816.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt>Arnolfini-Hochzeit (1434)</FrageSubjekt>
+                <AntwortSubjekt>Jan van Eyck (1390 - 1441)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Arnolfini-Hochzeit (1434).png</ImagefileFrage>
+                <ImagefileAntwort>Jan van Eyck (1390 - 1441).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Arnolfini-Hochzeit</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Jan_van_Eyck</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Jan_van_Eyck" class="extiw" title="w:en:Jan van Eyck">&lt;span title="Flemish painter (c.1390–1441)">Jan van Eyck&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Jan_van_Eyck" class="extiw" title="w:en:Jan van Eyck">&lt;span title="Flemish painter (c.1390–1441)">Jan van Eyck&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_in_a_Turban_(Jan_van_Eyck)_with_frame.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="16">
+                <FrageSubjekt>Der Garten der Lüste (ca. 1500)</FrageSubjekt>
+                <AntwortSubjekt>Hieronymus Bosch (1450 - 1516)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Garten der Lüste (ca. 1500).png</ImagefileFrage>
+                <ImagefileAntwort>Hieronymus Bosch (1450 - 1516).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Garten_der_Lüste_(Bosch)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Hieronymus_Bosch</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Hieronymus_Bosch" class="extiw" title="w:en:Hieronymus Bosch">&lt;span title="Dutch painter (c. 1450–1516)">Hieronymus Bosch&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Hieronymus_Bosch" class="extiw" title="w:en:Hieronymus Bosch">&lt;span title="Dutch painter (c. 1450–1516)">Hieronymus Bosch&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_006_central_panel_03_detail_01.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="17">
+                <FrageSubjekt>Amerikanische Gotik (1930)</FrageSubjekt>
+                <AntwortSubjekt>Grant Wood (1891 - 1942)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Amerikanische Gotik (1930).png</ImagefileFrage>
+                <ImagefileAntwort>Grant Wood (1891 - 1942).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/American_Gothic</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Grant_Wood</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Grant_Wood" class="extiw" title="w:en:Grant Wood">&lt;span title="American painter (1891–1942)">Grant Wood&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Grant_Wood" class="extiw" title="w:en:Grant Wood">&lt;span title="American painter (1891–1942)">Grant Wood&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Grant_DeVolson_Wood_-_American_Gothic.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Grant_Wood.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="18">
+                <FrageSubjekt>Die Schule von Athen (1511)</FrageSubjekt>
+                <AntwortSubjekt>Raffael (1483 - 1520)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Schule von Athen (1511).png</ImagefileFrage>
+                <ImagefileAntwort>Raffael (1483 - 1520).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Schule_von_Athen</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Raffael</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Raphael" class="extiw" title="w:en:Raphael">&lt;span title="Italian painter and architect (1483–1520)">Raphael&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Raphael" class="extiw" title="w:en:Raphael">&lt;span title="Italian painter and architect (1483–1520)">Raphael&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:La_scuola_di_Atene.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="19">
+                <FrageSubjekt>Das Frühstück im Grünen (1863)</FrageSubjekt>
+                <AntwortSubjekt>Édouard Manet (1832 - 1883)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Frühstück im Grünen (1863).png</ImagefileFrage>
+                <ImagefileAntwort>Édouard Manet (1832 - 1883).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Frühstück_im_Grünen_(Manet)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Édouard_Manet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:%C3%89douard_Manet" class="extiw" title="w:en:Édouard Manet">&lt;span title="French painter (1832–1883)">Édouard Manet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Nadar" class="extiw" title="w:en:Nadar">&lt;span title="French photographer and balloonist (1820–1910)">Nadar&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Édouard_Manet_-_Le_Déjeuner_sur_l'herbe.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Édouard_Manet.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="20">
+                <FrageSubjekt>Die Anatomie des Dr. Tulp (1632)</FrageSubjekt>
+                <AntwortSubjekt>Rembrandt (1606-1669)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Anatomie des Dr. Tulp (1632).png</ImagefileFrage>
+                <ImagefileAntwort>Rembrandt (1606-1669).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Anatomie_des_Dr._Tulp</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Rembrandt_van_Rijn</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt" class="extiw" title="w:en:Rembrandt">&lt;span title="Dutch painter and printmaker (1606–1669)">Rembrandt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt" class="extiw" title="w:en:Rembrandt">&lt;span title="Dutch painter and printmaker (1606–1669)">Rembrandt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Kenwood).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="21">
+                <FrageSubjekt>Selbstbildnis mit Dornenhalsband (1940)</FrageSubjekt>
+                <AntwortSubjekt>Frida Kahlo (1907-1954)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Selbstbildnis mit Dornenhalsband (1940).png</ImagefileFrage>
+                <ImagefileAntwort>Frida Kahlo (1907-1954).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Self-Portrait_with_Thorn_Necklace_and_Hummingbird</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Frida_Kahlo</InfoURLAntwort>
+                <ImageFrageAuthor>Frida Kahlo[]</ImageFrageAuthor>
+                <ImageFrageLizenz>PD[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Guillermo_Kahlo" class="extiw" title="w:en:Guillermo Kahlo">&lt;span title="german-Mexican photographer">Guillermo Kahlo&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Frida_Kahlo_(self_portrait).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="22">
+                <FrageSubjekt>Die Nachtwache (1642)</FrageSubjekt>
+                <AntwortSubjekt>Rembrandt (1606-1669)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Nachtwache (1642).png</ImagefileFrage>
+                <ImagefileAntwort>Rembrandt (1606-1669).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Nachtwache</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Rembrandt_van_Rijn</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt" class="extiw" title="w:en:Rembrandt">&lt;span title="Dutch painter and printmaker (1606–1669)">Rembrandt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt" class="extiw" title="w:en:Rembrandt">&lt;span title="Dutch painter and printmaker (1606–1669)">Rembrandt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_HD.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Kenwood).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="23">
+                <FrageSubjekt>Die Kartenspieler (1890–1892)</FrageSubjekt>
+                <AntwortSubjekt>Paul Cézanne (1839 - 1906)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Kartenspieler (1890–1892).png</ImagefileFrage>
+                <ImagefileAntwort>Paul Cézanne (1839 - 1906).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Kartenspieler</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Paul_Cézanne</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Paul_C%C3%A9zanne" class="extiw" title="w:en:Paul Cézanne">&lt;span title="French painter (1839–1906)">Paul Cézanne&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;div class="fn value">
+Unknown author&lt;span style="display: none;">Unknown author&lt;/span>&lt;/div>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_Cézanne,_Metropolitan_Museum_of_Art.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Paul_cezanne_1861.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="24">
+                <FrageSubjekt>Das Frühstück der Ruderer (1881)</FrageSubjekt>
+                <AntwortSubjekt>Pierre-Auguste Renoir (1841 - 1919)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Frühstück der Ruderer (1881).png</ImagefileFrage>
+                <ImagefileAntwort>Pierre-Auguste Renoir (1841 - 1919).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Frühstück_der_Ruderer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pierre-Auguste_Renoir</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pierre-Auguste_Renoir" class="extiw" title="w:en:Pierre-Auguste Renoir">&lt;span title="French painter and sculptor (1841–1919)">Pierre-Auguste Renoir&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown&lt;span style="display: none;">Unknown &lt;/span> Musée d'Orsay, Dist. RMN-Grand Palais / Patrice Schmidt[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir,_uncropped_image.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="25">
+                <FrageSubjekt>Das Narrenschiff (1494)</FrageSubjekt>
+                <AntwortSubjekt>Hieronymus Bosch (1450 - 1516)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Narrenschiff (1494).png</ImagefileFrage>
+                <ImagefileAntwort>Hieronymus Bosch (1450 - 1516).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Narrenschiff_(Hieronymus_Bosch)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Hieronymus_Bosch</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Hieronymus_Bosch" class="extiw" title="w:en:Hieronymus Bosch">&lt;span title="Dutch painter (c. 1450–1516)">Hieronymus Bosch&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Hieronymus_Bosch" class="extiw" title="w:en:Hieronymus Bosch">&lt;span title="Dutch painter (c. 1450–1516)">Hieronymus Bosch&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_011.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_006_central_panel_03_detail_01.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="26">
+                <FrageSubjekt>Impression, Sonnenaufgang (1872)</FrageSubjekt>
+                <AntwortSubjekt>Claude Monet (1840-1926)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Impression, Sonnenaufgang (1872).png</ImagefileFrage>
+                <ImagefileAntwort>Claude Monet (1840-1926).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Impression,_Sonnenaufgang</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Claude_Monet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Claude_Monet" class="extiw" title="w:en:Claude Monet">&lt;span title="French painter (1840–1926)">Claude Monet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Nadar" class="extiw" title="w:en:Nadar">&lt;span title="French photographer and balloonist (1820–1910)">Nadar&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="27">
+                <FrageSubjekt>Bal du moulin de la Galette (1876)</FrageSubjekt>
+                <AntwortSubjekt>Pierre-Auguste Renoir (1841 - 1919)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Bal du moulin de la Galette (1876).png</ImagefileFrage>
+                <ImagefileAntwort>Pierre-Auguste Renoir (1841 - 1919).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pierre-Auguste_Renoir</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pierre-Auguste_Renoir" class="extiw" title="w:en:Pierre-Auguste Renoir">&lt;span title="French painter and sculptor (1841–1919)">Pierre-Auguste Renoir&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown&lt;span style="display: none;">Unknown &lt;/span> Musée d'Orsay, Dist. RMN-Grand Palais / Patrice Schmidt[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir,_uncropped_image.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="28">
+                <FrageSubjekt>Der Wanderer über dem Nebelmeer (1818)</FrageSubjekt>
+                <AntwortSubjekt>Caspar David Friedrich (1774-1840)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Wanderer über dem Nebelmeer (1818).png</ImagefileFrage>
+                <ImagefileAntwort>Caspar David Friedrich (1774-1840).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Wanderer_über_dem_Nebelmeer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Caspar_David_Friedrich</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Caspar_David_Friedrich" class="extiw" title="w:en:Caspar David Friedrich">&lt;span title="German Romantic landscape painter (1774–1840)">Caspar David Friedrich&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johann_Karl_B%C3%A4hr" class="extiw" title="w:en:Johann Karl Bähr">&lt;span title="German artist (1801-1869)">Johann Karl Bähr&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Ueber-die-sammlung-19-jahrhundert-caspar-david-friedrich-wanderer-ueber-dem-nebelmeer.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Carl_Johann_Baehr_-_Bildnis_des_Malers_Caspar_David_Friedrich.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="29">
+                <FrageSubjekt>Das Eismeer (1823–1824)</FrageSubjekt>
+                <AntwortSubjekt>Caspar David Friedrich (1774-1840)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Eismeer (1823–1824).png</ImagefileFrage>
+                <ImagefileAntwort>Caspar David Friedrich (1774-1840).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Eismeer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Caspar_David_Friedrich</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Caspar_David_Friedrich" class="extiw" title="w:en:Caspar David Friedrich">&lt;span title="German Romantic landscape painter (1774–1840)">Caspar David Friedrich&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="30">
+                <FrageSubjekt>Die Frauen von Algier (1955)</FrageSubjekt>
+                <AntwortSubjekt>Pablo Picasso (1881-1973)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Frauen von Algier (1955).png</ImagefileFrage>
+                <ImagefileAntwort>Pablo Picasso (1881-1973).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Frauen_von_Algier</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pablo_Picasso</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Eug%C3%A8ne_Delacroix" class="extiw" title="w:en:Eugène Delacroix">&lt;span title="French painter (1798–1863)">Eugène Delacroix&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:WomenofAlgiers.JPG</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="31">
+                <FrageSubjekt>Die Geburt der Venus (ca. 1485)</FrageSubjekt>
+                <AntwortSubjekt>Sandro Botticelli (1445-1510)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Geburt der Venus (ca. 1485).png</ImagefileFrage>
+                <ImagefileAntwort>Sandro Botticelli (1445-1510).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Geburt_der_Venus_(Botticelli)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Sandro_Botticelli</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Sandro_Botticelli" class="extiw" title="w:en:Sandro Botticelli">&lt;span title="Italian painter (1445–1510)">Sandro Botticelli&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="32">
+                <FrageSubjekt>Primavera (Frühling) (ca. 1482)</FrageSubjekt>
+                <AntwortSubjekt>Sandro Botticelli (1445-1510)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Primavera (Frühling) (ca. 1482).png</ImagefileFrage>
+                <ImagefileAntwort>Sandro Botticelli (1445-1510).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Primavera_(Botticelli)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Sandro_Botticelli</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Sandro_Botticelli" class="extiw" title="w:en:Sandro Botticelli">&lt;span title="Italian painter (1445–1510)">Sandro Botticelli&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="33">
+                <FrageSubjekt>Selbstbildnis (1889)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Selbstbildnis (1889).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Vincent_van_Gogh#Selbstporträts</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Self-portrait_-_Vincent_van_Gogh.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="34">
+                <FrageSubjekt>Christus im Sturm auf dem See Genezareth (1633)</FrageSubjekt>
+                <AntwortSubjekt>Rembrandt (1606-1669)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Christus im Sturm auf dem See Genezareth (1633).png</ImagefileFrage>
+                <ImagefileAntwort>Rembrandt (1606-1669).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Christus_im_Sturm_auf_dem_See_Genezareth_(Rembrandt)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Rembrandt</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt" class="extiw" title="w:en:Rembrandt">&lt;span title="Dutch painter and printmaker (1606–1669)">Rembrandt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="35">
+                <FrageSubjekt>Das Urteil des Paris (1636)</FrageSubjekt>
+                <AntwortSubjekt>Peter Paul Rubens (1577 - 1640)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Urteil des Paris (1636).png</ImagefileFrage>
+                <ImagefileAntwort>Peter Paul Rubens (1577 - 1640).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Peter_Paul_Rubens</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Peter_Paul_Rubens</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Peter_Paul_Rubens" class="extiw" title="w:en:Peter Paul Rubens">&lt;span title="Flemish painter (1577–1640)">Peter Paul Rubens&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Peter_Paul_Rubens" class="extiw" title="w:en:Peter Paul Rubens">&lt;span title="Flemish painter (1577–1640)">Peter Paul Rubens&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Rubens_-_Judgement_of_Paris.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Selfportrait_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="36">
+                <FrageSubjekt>Die drei Grazien (1639)</FrageSubjekt>
+                <AntwortSubjekt>Peter Paul Rubens (1577 - 1640)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die drei Grazien (1639).png</ImagefileFrage>
+                <ImagefileAntwort>Peter Paul Rubens (1577 - 1640).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_drei_Grazien_(Raffael)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Peter_Paul_Rubens</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Raphael" class="extiw" title="w:en:Raphael">&lt;span title="Italian painter and architect (1483–1520)">Raphael&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Raphaël_-_Les_Trois_Grâces_-_Google_Art_Project_2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="37">
+                <FrageSubjekt>Schlafende Venus (1510)</FrageSubjekt>
+                <AntwortSubjekt>Giorgione (1477 - 1510)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Schlafende Venus (1510).png</ImagefileFrage>
+                <ImagefileAntwort>Giorgione (1477 - 1510).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Schlummernde_Venus</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Giorgione</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Titian" class="extiw" title="w:en:Titian">&lt;span title="Italian painter (c.1490–1576)">Titian&lt;/span>&lt;/a>&lt;/bdi> / &lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Giorgione" class="extiw" title="w:en:Giorgione">&lt;span title="Venetian Renaissance painter (1478–1510)">Giorgione&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Giorgione" class="extiw" title="w:en:Giorgione">&lt;span title="Venetian Renaissance painter (1478–1510)">Giorgione&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Giorgione_-_Sleeping_Venus_-_Google_Art_Project_2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Giorgione,_Self-Portrait_braunschweig.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="38">
+                <FrageSubjekt>Junge Frau mit Einhorn (1506)</FrageSubjekt>
+                <AntwortSubjekt>Raffael (1483 - 1520)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Junge Frau mit Einhorn (1506).png</ImagefileFrage>
+                <ImagefileAntwort>Raffael (1483 - 1520).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Dame_mit_dem_Einhorn</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Raffael</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Raphael" class="extiw" title="w:en:Raphael">&lt;span title="Italian painter and architect (1483–1520)">Raphael&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Sanzio,_Raffaelo_-_Dama_con_Liocorno_-_1506.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="39">
+                <FrageSubjekt>Die Rückkehr des verlorenen Sohnes (1668)</FrageSubjekt>
+                <AntwortSubjekt>Rembrandt (1606-1669)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Rückkehr des verlorenen Sohnes (1668).png</ImagefileFrage>
+                <ImagefileAntwort>Rembrandt (1606-1669).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Rückkehr_des_verlorenen_Sohnes_(Rembrandt)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Rembrandt</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt" class="extiw" title="w:en:Rembrandt">&lt;span title="Dutch painter and printmaker (1606–1669)">Rembrandt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="40">
+                <FrageSubjekt>Die Madonna von Loreto (1604)</FrageSubjekt>
+                <AntwortSubjekt>Caravaggio (1571 - 1610)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Madonna von Loreto (1604).png</ImagefileFrage>
+                <ImagefileAntwort>Caravaggio (1571 - 1610).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Madonna_di_Loreto_(Caravaggio)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Michelangelo_Merisi_da_Caravaggio</InfoURLAntwort>
+                <ImageFrageAuthor>Gsimonov[//commons.wikimedia.org/wiki/User:Gsimonov]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Ottavio_Leoni" class="extiw" title="w:en:Ottavio Leoni">&lt;span title="Roman painter (1578-1630)">Ottavio Leoni&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Caravaggio_—_Madonna_di_Loreto.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bild-Ottavio_Leoni,_Caravaggio.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="41">
+                <FrageSubjekt>Judith enthauptet Holofernes (1599)</FrageSubjekt>
+                <AntwortSubjekt>Caravaggio (1571 - 1610)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Judith enthauptet Holofernes (1599).png</ImagefileFrage>
+                <ImagefileAntwort>Caravaggio (1571 - 1610).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Judith_und_Holofernes_(Caravaggio)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Caravaggio</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Caravaggio" class="extiw" title="w:en:Caravaggio">&lt;span title="Italian painter (1571–1610)">Caravaggio&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Judith_Beheading_Holofernes-Caravaggio_(c.1598-9).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="42">
+                <FrageSubjekt>Mädchen mit Pfirsichen (1887)</FrageSubjekt>
+                <AntwortSubjekt>Walentin Serow (1865 - 1911)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Mädchen mit Pfirsichen (1887).png</ImagefileFrage>
+                <ImagefileAntwort>Walentin Serow (1865 - 1911).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Walentin_Alexandrowitsch_Serow</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Walentin_Alexandrowitsch_Serow</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Valentin_Serov" class="extiw" title="w:en:Valentin Serov">&lt;span title="Russian painter (1865–1911)">Valentin Serov&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Valentin_Serov" class="extiw" title="w:en:Valentin Serov">&lt;span title="Russian painter (1865–1911)">Valentin Serov&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Walentin_Alexandrowitsch_Serow_Girl_with_Peaches.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Serov_Self.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="43">
+                <FrageSubjekt>Die Kindheit der Maria (1849)</FrageSubjekt>
+                <AntwortSubjekt>Dante Gabriel Rossetti (1828 - 1882)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Kindheit der Maria (1849).png</ImagefileFrage>
+                <ImagefileAntwort>Dante Gabriel Rossetti (1828 - 1882).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Dante_Gabriel_Rossetti</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Dante_Gabriel_Rossetti</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Dante_Gabriel_Rossetti" class="extiw" title="w:en:Dante Gabriel Rossetti">&lt;span title="English poet, illustrator, painter, and translator (1828-1882)">Dante Gabriel Rossetti&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Lewis_Carroll" class="extiw" title="w:en:Lewis Carroll">&lt;span title="British author and scholar (1832–1898)">Lewis Carroll&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_The_Girlhood_of_Mary_Virgin.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_001.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="44">
+                <FrageSubjekt>Die Musikstunde (1662–1665)</FrageSubjekt>
+                <AntwortSubjekt>Jan Vermeer (1632 - 1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Musikstunde (1662–1665).png</ImagefileFrage>
+                <ImagefileAntwort>Jan Vermeer (1632 - 1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Musikstunde_(Vermeer)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Jan_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman,_'The_Music_Lesson'_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="45">
+                <FrageSubjekt>Seerosen (1906)</FrageSubjekt>
+                <AntwortSubjekt>Claude Monet (1840-1926)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Seerosen (1906).png</ImagefileFrage>
+                <ImagefileAntwort>Claude Monet (1840-1926).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Claude_Monet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Claude_Monet" class="extiw" title="w:en:Claude Monet">&lt;span title="French painter (1840–1926)">Claude Monet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Monet_Water-Lilies_1903_DAI.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="46">
+                <FrageSubjekt>Porträt der Adele Bloch-Bauer I (1907)</FrageSubjekt>
+                <AntwortSubjekt>Gustav Klimt (1862 - 1918)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Porträt der Adele Bloch-Bauer I (1907).png</ImagefileFrage>
+                <ImagefileAntwort>Gustav Klimt (1862 - 1918).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Adele_Bloch-Bauer_I</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustav_Klimt</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustav_Klimt" class="extiw" title="w:en:Gustav Klimt">&lt;span title="Austrian painter (1862–1918)">Gustav Klimt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="47">
+                <FrageSubjekt>Der Kuss (1908)</FrageSubjekt>
+                <AntwortSubjekt>Gustav Klimt (1862 - 1918)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Kuss (1908).png</ImagefileFrage>
+                <ImagefileAntwort>Gustav Klimt (1862 - 1918).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Kuss_(Klimt)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustav_Klimt</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustav_Klimt" class="extiw" title="w:en:Gustav Klimt">&lt;span title="Austrian painter (1862–1918)">Gustav Klimt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="48">
+                <FrageSubjekt>Der Baum des Lebens (1909)</FrageSubjekt>
+                <AntwortSubjekt>Gustav Klimt (1862 - 1918)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Baum des Lebens (1909).png</ImagefileFrage>
+                <ImagefileAntwort>Gustav Klimt (1862 - 1918).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/The_Tree_of_Life,_Stoclet_Frieze</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustav_Klimt</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustav_Klimt" class="extiw" title="w:en:Gustav Klimt">&lt;span title="Austrian painter (1862–1918)">Gustav Klimt&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Gustav_Klimt_032.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="49">
+                <FrageSubjekt>Komposition VII (1913)</FrageSubjekt>
+                <AntwortSubjekt>Wassily Kandinsky (1866 - 1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Komposition VII (1913).png</ImagefileFrage>
+                <ImagefileAntwort>Wassily Kandinsky (1866 - 1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Composition_VII</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Wassily_Kandinsky</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Wassily_Kandinsky" class="extiw" title="w:en:Wassily Kandinsky">&lt;span title="Russian painter (1866–1944)">Wassily Kandinsky&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;span lang="en">Anonymous&lt;/span>&lt;span style="display:none">Unknown author&lt;/span>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1913_-_Composition_7.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Vassily-Kandinsky.jpeg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="50">
+                <FrageSubjekt>Komposition 8  (1923)</FrageSubjekt>
+                <AntwortSubjekt>Wassily Kandinsky (1866 - 1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Komposition 8  (1923).png</ImagefileFrage>
+                <ImagefileAntwort>Wassily Kandinsky (1866 - 1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Komposition_8</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Wassily_Kandinsky</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Wassily_Kandinsky" class="extiw" title="w:en:Wassily Kandinsky">&lt;span title="Russian painter (1866–1944)">Wassily Kandinsky&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Musée_Guggenheim,_New_York.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="51">
+                <FrageSubjekt>Der alte Gitarrist (1903)</FrageSubjekt>
+                <AntwortSubjekt>Pablo Picasso (1881-1973)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der alte Gitarrist (1903).png</ImagefileFrage>
+                <ImagefileAntwort>Pablo Picasso (1881-1973).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/The_Old_Guitarist</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pablo_Picasso</InfoURLAntwort>
+                <ImageFrageAuthor>Pablo Picasso[//en.wikipedia.org/wiki/Pablo_Picasso]</ImageFrageAuthor>
+                <ImageFrageLizenz>PD-US[//en.wikipedia.org/wiki/File:Old_guitarist_chicago.jpg]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Old_guitarist_chicago.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="52">
+                <FrageSubjekt>Galatea der Sphären (1952)</FrageSubjekt>
+                <AntwortSubjekt>Salvador Dalí (1904-1989)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Galatea der Sphären (1952).png</ImagefileFrage>
+                <ImagefileAntwort>Salvador Dalí (1904-1989).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Galatea_of_the_Spheres</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Salvador_Dalí</InfoURLAntwort>
+                <ImageFrageAuthor>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Fair use[//en.wikipedia.org/wiki/File:Galaofspheres.JPG]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Roger Higgins, World Telegram staff photographer[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Galaofspheres.JPG</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Salvador_Dali_NYWTS.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="53">
+                <FrageSubjekt>Broadway Boogie Woogie (1942–1943)</FrageSubjekt>
+                <AntwortSubjekt>Piet Mondrian (1872 - 1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Broadway Boogie Woogie (1942–1943).png</ImagefileFrage>
+                <ImagefileAntwort>Piet Mondrian (1872 - 1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Victory_Boogie_Woogie</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Piet_Mondrian</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Piet_Mondrian" class="extiw" title="w:en:Piet Mondrian">&lt;span title="Dutch painter (1872–1944)">Piet Mondrian&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Anonymous (photographer)[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_Victory_Boogie_Woogie.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Piet_Mondrian_2.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="54">
+                <FrageSubjekt>Victory Boogie Woogie (1944)</FrageSubjekt>
+                <AntwortSubjekt>Piet Mondrian (1872 - 1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Victory Boogie Woogie (1944).png</ImagefileFrage>
+                <ImagefileAntwort>Piet Mondrian (1872 - 1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Victory_Boogie_Woogie</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Piet_Mondrian</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Piet_Mondrian" class="extiw" title="w:en:Piet Mondrian">&lt;span title="Dutch painter (1872–1944)">Piet Mondrian&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_Victory_Boogie_Woogie.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="55">
+                <FrageSubjekt>Der liebes Kranke (1916)</FrageSubjekt>
+                <AntwortSubjekt>George Grosz (1893 - 1959)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der liebes Kranke (1916).png</ImagefileFrage>
+                <ImagefileAntwort>George Grosz (1893 - 1959).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/The_Love_Sick</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/George_Grosz</InfoURLAntwort>
+                <ImageFrageAuthor>w:George Grosz[//en.wikipedia.org/wiki/George_Grosz]</ImageFrageAuthor>
+                <ImageFrageLizenz>PD-US[//en.wikipedia.org/wiki/File:Der_Liebeskranke.jpg]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;span lang="en">Anonymous&lt;/span>&lt;span style="display:none">Unknown author&lt;/span>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Der_Liebeskranke.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:George_Grosz_1930.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="56">
+                <FrageSubjekt>Eine moderne Olympia (1873_74)</FrageSubjekt>
+                <AntwortSubjekt>Paul Cézanne (1839 - 1906)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Eine moderne Olympia (1873_74).png</ImagefileFrage>
+                <ImagefileAntwort>Paul Cézanne (1839 - 1906).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Paul_Cézanne</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Paul_C%C3%A9zanne</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Paul_C%C3%A9zanne" class="extiw" title="w:en:Paul Cézanne">&lt;span title="French painter (1839–1906)">Paul Cézanne&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Paul_Cezanne,_A_Modern_Olympia,_c._1873-1874.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="57">
+                <FrageSubjekt>Das Haus des Gehängten (1873)</FrageSubjekt>
+                <AntwortSubjekt>Paul Cézanne (1839 - 1906)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Haus des Gehängten (1873).png</ImagefileFrage>
+                <ImagefileAntwort>Paul Cézanne (1839 - 1906).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Paul_Cézanne</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Paul_C%C3%A9zanne</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Paul_C%C3%A9zanne" class="extiw" title="w:en:Paul Cézanne">&lt;span title="French painter (1839–1906)">Paul Cézanne&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Paul_Cezanne,_The_Hanged_Man's_House,_1873.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="58">
+                <FrageSubjekt>Die große Odaliske (1814)</FrageSubjekt>
+                <AntwortSubjekt>Jean-Auguste-Dominique Ingres (1780 - 1867)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die große Odaliske (1814).png</ImagefileFrage>
+                <ImagefileAntwort>Jean-Auguste-Dominique Ingres (1780 - 1867).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Grande_Odalisque</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Jean-Auguste-Dominique_Ingres" class="extiw" title="w:en:Jean-Auguste-Dominique Ingres">&lt;span title="French painter (1780–1867)">Jean-Auguste-Dominique Ingres&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Jean-Auguste-Dominique_Ingres" class="extiw" title="w:en:Jean-Auguste-Dominique Ingres">&lt;span title="French painter (1780–1867)">Jean-Auguste-Dominique Ingres&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_RF_1158.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_Autoportrait_à_vingt-quatre_ans_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="59">
+                <FrageSubjekt>Der Tod des Sokrates (1873)</FrageSubjekt>
+                <AntwortSubjekt>Jacques-Louis David (1748 - 1825)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Tod des Sokrates (1783).png</ImagefileFrage>
+                <ImagefileAntwort>Jacques-Louis David (1748 - 1825).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Tod_des_Sokrates</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Jacques-Louis_David</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Jacques-Louis_David" class="extiw" title="w:en:Jacques-Louis David">&lt;span title="French painter (1748–1825)">Jacques-Louis David&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Jacques-Louis_David" class="extiw" title="w:en:Jacques-Louis David">&lt;span title="French painter (1748–1825)">Jacques-Louis David&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:David_Self_Portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="60">
+                <FrageSubjekt>Die Bar in den Folies-Bergère (1882)</FrageSubjekt>
+                <AntwortSubjekt>Édouard Manet (1832 - 1883)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Bar in den Folies-Bergère (1882).png</ImagefileFrage>
+                <ImagefileAntwort>Édouard Manet (1832 - 1883).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Bar_in_den_Folies_Bergère</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/%C3%89douard_Manet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:%C3%89douard_Manet" class="extiw" title="w:en:Édouard Manet">&lt;span title="French painter (1832–1883)">Édouard Manet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Edouard_Manet,_A_Bar_at_the_Folies-Bergère.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="61">
+                <FrageSubjekt>Rehe im Walde II (1914)</FrageSubjekt>
+                <AntwortSubjekt>Franz Marc (1880 - 1916)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Rehe im Walde II (1914).png</ImagefileFrage>
+                <ImagefileAntwort>Franz Marc (1880 - 1916).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Rehe_im_Walde_II</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Franz_Marc</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Franz_Marc" class="extiw" title="w:en:Franz Marc">&lt;span title="German artist (1880–1916)">Franz Marc&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown author&lt;span style="display: none;">Unknown author&lt;/span>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Rehe_im_Walde_II_1914.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:FranzMarc.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="62">
+                <FrageSubjekt>Der Tanz (1909)</FrageSubjekt>
+                <AntwortSubjekt>Henri Matisse (1869 - 1954)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Tanz (1909).png</ImagefileFrage>
+                <ImagefileAntwort>Henri Matisse (1869 - 1954).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Tanz_(Gemälde)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Henri_Matisse</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;p>Henri Matisse&lt;br>
+&lt;/p>
+（存活時間：1954）[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Carl_Van_Vechten" class="extiw" title="w:en:Carl Van Vechten">&lt;span title="American writer and photographer (1880–1964)">Carl Van Vechten&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:La_danse_(I)_by_Matisse.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Matisse_1933_May_20.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="63">
+                <FrageSubjekt>Die Musik (1910)</FrageSubjekt>
+                <AntwortSubjekt>Henri Matisse (1869 - 1954)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Musik (1910).png</ImagefileFrage>
+                <ImagefileAntwort>Henri Matisse (1869 - 1954).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Henri_Matisse</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Henri_Matisse</InfoURLAntwort>
+                <ImageFrageAuthor>Henri Matisse[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Carl_Van_Vechten" class="extiw" title="w:en:Carl Van Vechten">&lt;span title="American writer and photographer (1880–1964)">Carl Van Vechten&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:La_Musique,_par_Henri_Matisse_(1910).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Matisse_1933_May_20.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="64">
+                <FrageSubjekt>Isabella von Bourbon (1630)</FrageSubjekt>
+                <AntwortSubjekt>Diego Velázquez (1599 - 1660)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Isabella von Bourbon (1630).png</ImagefileFrage>
+                <ImagefileAntwort>Diego Velázquez (1599 - 1660).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Diego_Velázquez</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Diego_Vel%C3%A1zquez</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Diego_Vel%C3%A1zquez" class="extiw" title="w:en:Diego Velázquez">&lt;span title="Spanish painter (1599-1660)">Diego Velázquez&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Isabel_de_Borbón,_from_Statens_Museum_for_Kunst,_by_Diego_Velázquez.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="65">
+                <FrageSubjekt>Liegender Hund im Schnee (1911)</FrageSubjekt>
+                <AntwortSubjekt>Franz Marc (1880 - 1916)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Liegender Hund im Schnee (1911).png</ImagefileFrage>
+                <ImagefileAntwort>Franz Marc (1880 - 1916).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Franz_Marc</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Franz_Marc</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Franz_Marc" class="extiw" title="w:en:Franz Marc">&lt;span title="German artist (1880–1916)">Franz Marc&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>PDM-owner[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Dog_Lying_in_the_Snow_by_Franz_Marc_(SM_2085).png</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="66">
+                <FrageSubjekt>Gasometer Schöneberg (1912)</FrageSubjekt>
+                <AntwortSubjekt>Lyonel Feininger (1871 - 1956)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gasometer Schöneberg (1912).png</ImagefileFrage>
+                <ImagefileAntwort>Lyonel Feininger (1871 - 1956).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Lyonel_Feininger</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Lyonel_Feininger</InfoURLAntwort>
+                <ImageFrageAuthor>OTFW[//commons.wikimedia.org/wiki/User:OTFW]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Hugo_Erfurth" class="extiw" title="w:en:Hugo Erfurth">&lt;span title="German photographer (1874–1948)">Hugo Erfurth&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Lyonel_Feininger_-_Gasometer_in_Berlin-Schöneberg_1912.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Lyonel_Feininger_by_Hugo_Erfurth_1941.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="67">
+                <FrageSubjekt>Indefinite Divisibility (1942)</FrageSubjekt>
+                <AntwortSubjekt>Yves Tanguy (1900 - 1955)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Indefinite Divisibility (1942).png</ImagefileFrage>
+                <ImagefileAntwort>Yves Tanguy (1900 - 1955).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Yves_Tanguy</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Yves_Tanguy</InfoURLAntwort>
+                <ImageFrageAuthor>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Fair use[//en.wikipedia.org/wiki/File:Indefinite_Divisibility.jpg]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Denise Bellon[//en.wikipedia.org/wiki/Denise_Bellon]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Fair use[//en.wikipedia.org/wiki/File:Yves_Tanguy_(by_Denise_Bellon).png]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Indefinite_Divisibility.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://en.wikipedia.org/wiki/File:Yves_Tanguy_(by_Denise_Bellon).png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="68">
+                <FrageSubjekt>Dynamismus eines Hundes an der Leine (1912)</FrageSubjekt>
+                <AntwortSubjekt>Giacomo Balla (1871 - 1958)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Dynamismus eines Hundes an der Leine (1912).png</ImagefileFrage>
+                <ImagefileAntwort>Giacomo Balla (1871 - 1958).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Giacomo_Balla</InfoURLAntwort>
+                <ImageFrageAuthor>Giacomo Balla[//en.wikipedia.org/wiki/Giacomo_Balla]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Fair use[//en.wikipedia.org/wiki/File:Giacomo_Balla,_Artistapl%C3%A1stico,_Archivo_del_900,_MART,_Rovereto.jpg]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Giacomo_Balla,_1912,_Dynamism_of_a_Dog_on_a_Leash,_oil_on_canvas,_89.8_x_109.8_cm,_Albright-Knox_Art_Gallery.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://en.wikipedia.org/wiki/File:Giacomo_Balla,_Artistaplástico,_Archivo_del_900,_MART,_Rovereto.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="69">
+                <FrageSubjekt>Das schwarze Quadrat (1915)</FrageSubjekt>
+                <AntwortSubjekt>Kasimir Malewitsch (1879 - 1935)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das schwarze Quadrat (1915).png</ImagefileFrage>
+                <ImagefileAntwort>Kasimir Malewitsch (1879 - 1935).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Schwarze_Quadrat</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Kasimir_Sewerinowitsch_Malewitsch</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Kazimir_Malevich" class="extiw" title="w:en:Kazimir Malevich">&lt;span title="Ukrainian avant-garde artist of Polish ancestry. Founder of the Suprematist movement (1879–1935)">Kazimir Malevich&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Kazimir_Malevich" class="extiw" title="w:en:Kazimir Malevich">&lt;span title="Ukrainian avant-garde artist of Polish ancestry. Founder of the Suprematist movement (1879–1935)">Kazimir Malevich&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Автопортрет._Художник._1933._ГРМ.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="70">
+                <FrageSubjekt>Komposition VIII (1923)</FrageSubjekt>
+                <AntwortSubjekt>Wassily Kandinsky (1866 - 1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Komposition VIII (1923).png</ImagefileFrage>
+                <ImagefileAntwort>Wassily Kandinsky (1866 - 1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Wassily_Kandinsky</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Wassily_Kandinsky</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Wassily_Kandinsky" class="extiw" title="w:en:Wassily Kandinsky">&lt;span title="Russian painter (1866–1944)">Wassily Kandinsky&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Musée_Guggenheim,_New_York.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="71">
+                <FrageSubjekt>Frühlingsgarten in Blüte (1904)</FrageSubjekt>
+                <AntwortSubjekt>Kasimir Malewitsch (1879 - 1935)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Frühlingsgarten in Blüte (1904).png</ImagefileFrage>
+                <ImagefileAntwort>Kasimir Malewitsch (1879 - 1935).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Kasimir_Sewerinowitsch_Malewitsch</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Kasimir_Malewitsch</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Kazimir_Malevich" class="extiw" title="w:en:Kazimir Malevich">&lt;span title="Ukrainian avant-garde artist of Polish ancestry. Founder of the Suprematist movement (1879–1935)">Kazimir Malevich&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Spring_-_Garden_in_Blossom.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="72">
+                <FrageSubjekt>Blaues Pferd I (1911)</FrageSubjekt>
+                <AntwortSubjekt>Franz Marc (1880 - 1916)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Blaues Pferd I (1911).png</ImagefileFrage>
+                <ImagefileAntwort>Franz Marc (1880 - 1916).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Blaues_Pferd_I</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Franz_Marc</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Franz_Marc" class="extiw" title="w:en:Franz Marc">&lt;span title="German artist (1880–1916)">Franz Marc&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Franz_Marc_Blaues_Pferd_1911.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="73">
+                <FrageSubjekt>Komposition in Red, Blue and Yellow (1921)</FrageSubjekt>
+                <AntwortSubjekt>Piet Mondrian (1872 - 1944)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Komposition in Red, Blue and Yellow (1921).png</ImagefileFrage>
+                <ImagefileAntwort>Piet Mondrian (1872 - 1944).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Piet_Mondrian</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Piet_Mondrian</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Piet_Mondrian" class="extiw" title="w:en:Piet Mondrian">&lt;span title="Dutch painter (1872–1944)">Piet Mondrian&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1921_-_Composition_en_rouge,_jaune,_bleu_et_noir.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="74">
+                <FrageSubjekt>Der Turmbau zu Babel (1563)</FrageSubjekt>
+                <AntwortSubjekt>Pieter Bruegel der Ältere (1525 - 1569)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Turmbau zu Babel (1563).png</ImagefileFrage>
+                <ImagefileAntwort>Pieter Bruegel der Ältere (1525 - 1569).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Turmbau_zu_Babel_(Bruegel)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pieter_Bruegel_der_Ältere</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pieter_Bruegel_the_Elder" class="extiw" title="w:en:Pieter Bruegel the Elder">&lt;span title="Flemish painter (1526–1569)">Pieter Brueghel the Elder&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pieter_Bruegel_the_Elder" class="extiw" title="w:en:Pieter Bruegel the Elder">&lt;span title="Flemish painter (1526–1569)">Pieter Brueghel the Elder&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer,_ca._1566_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="75">
+                <FrageSubjekt>Der arme Poet (1839)</FrageSubjekt>
+                <AntwortSubjekt>Carl Spitzweg (1808-1885)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der arme Poet (1839).png</ImagefileFrage>
+                <ImagefileAntwort>Carl Spitzweg (1808-1885).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_arme_Poet</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Carl_Spitzweg</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Carl_Spitzweg" class="extiw" title="w:en:Carl Spitzweg">&lt;span title="German painter (1808–1885)">Carl Spitzweg&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Carl_Spitzweg" class="extiw" title="w:en:Carl Spitzweg">&lt;span title="German painter (1808–1885)">Carl Spitzweg&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Der_arme_Poet_(Neue_Pinakothek).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Selbstbildnis_(ca._1842).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="76">
+                <FrageSubjekt>Ein Sonntagnachmittag auf der Insel La Grande Jatte (1884-1886)</FrageSubjekt>
+                <AntwortSubjekt>Georges Seurat (1859-1891)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ein Sonntagnachmittag auf der Insel La Grande Jatte (1884-1886).png</ImagefileFrage>
+                <ImagefileAntwort>Georges Seurat (1859-1891).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ein_Sonntagnachmittag_auf_der_Insel_La_Grande_Jatte</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Georges_Seurat</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Georges_Seurat" class="extiw" title="w:en:Georges Seurat">&lt;span title="French painter (1859-1891)">Georges Seurat&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unidentified photographer[//commons.wikimedia.org/wiki/Category:19th-century_unidentified_photographers]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Un_dimanche_après-midi_à_l'Île_de_la_Grande_Jatte.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Georges_Seurat_1888.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="77">
+                <FrageSubjekt>Olympia (1863)</FrageSubjekt>
+                <AntwortSubjekt>Édouard Manet (1832-1883)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Olympia (1863).png</ImagefileFrage>
+                <ImagefileAntwort>Édouard Manet (1832-1883).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Olympia_(Gemälde)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Édouard_Manet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:%C3%89douard_Manet" class="extiw" title="w:en:Édouard Manet">&lt;span title="French painter (1832–1883)">Édouard Manet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Nadar" class="extiw" title="w:en:Nadar">&lt;span title="French photographer and balloonist (1820–1910)">Nadar&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_Project_2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Édouard_Manet.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="78">
+                <FrageSubjekt>Das Nachtcafé (1888)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Nachtcafé (1888).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Das_Nachtcafé</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Le_café_de_nuit_(The_Night_Café)_by_Vincent_van_Gogh.jpeg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="79">
+                <FrageSubjekt>Schlafzimmer in Arles (1888)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Schlafzimmer in Arles (1888).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Vincents_Schlafzimmer_in_Arles</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_137.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="80">
+                <FrageSubjekt>Zwölf Sonnenblumen (1888)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Zwölf Sonnenblumen (1888).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Sonnenblumen_(van_Gogh)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="81">
+                <FrageSubjekt>Bildnis des Dr. Gachet (1890)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Bildnis des Dr. Gachet (1890).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Porträt_des_Dr._Gachet</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>214,907,305,34,0,red,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Gachet.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="82">
+                <FrageSubjekt>Sternennacht über der Rhone (1888)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Sternennacht über der Rhone (1888).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Sternennacht_über_der_Rhone</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="83">
+                <FrageSubjekt>Das Milchmädchen (1658-1660)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Das Milchmädchen (1658-1660).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jan_Vermeer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Johannes_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="84">
+                <FrageSubjekt>Die Ansicht von Delft (1660-1661)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Ansicht von Delft (1660-1661).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ansicht_von_Delft</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Johannes_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="85">
+                <FrageSubjekt>Die Malkunst (1666-1668)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Malkunst (1666-1668).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Malkunst</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Johannes_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="86">
+                <FrageSubjekt>Der Astronom (1668)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Astronom (1668).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Astronom</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Johannes_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="87">
+                <FrageSubjekt>Der Geograph (1669)</FrageSubjekt>
+                <AntwortSubjekt>Johannes Vermeer (1632-1675)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Geograph (1669).png</ImagefileFrage>
+                <ImagefileAntwort>Johannes Vermeer (1632-1675).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Geograph</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Johannes_Vermeer</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Johannes_Vermeer" class="extiw" title="w:en:Johannes Vermeer">&lt;span title="Dutch painter (1632–1675)">Johannes Vermeer&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_Vermeer,_Der_Geograf,_1669.png</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="88">
+                <FrageSubjekt>Der 3. Mai 1808 (1814)</FrageSubjekt>
+                <AntwortSubjekt>Francisco de Goya (1746-1828)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der 3. Mai 1808 (1814).png</ImagefileFrage>
+                <ImagefileAntwort>Francisco de Goya (1746-1828).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Erschießung_der_Aufständischen</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Francisco_de_Goya</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Francisco_Goya" class="extiw" title="w:en:Francisco Goya">&lt;span title="Spanish painter and printmaker (1746–1828)">Francisco Goya&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,0,0,0,0,red,1|428,955,193,32,0,red,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="89">
+                <FrageSubjekt>Die nackte Maja (1797-1800)</FrageSubjekt>
+                <AntwortSubjekt>Francisco de Goya (1746-1828)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die nackte Maja (1797-1800).png</ImagefileFrage>
+                <ImagefileAntwort>Francisco de Goya (1746-1828).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_nackte_Maja</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Francisco_de_Goya</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Francisco_Goya" class="extiw" title="w:en:Francisco Goya">&lt;span title="Spanish painter and printmaker (1746–1828)">Francisco Goya&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Francisco_Goya" class="extiw" title="w:en:Francisco Goya">&lt;span title="Spanish painter and printmaker (1746–1828)">Francisco Goya&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:La_Maja_desnuda_por_Goya.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Self-portrait_at_69_Years_by_Francisco_de_Goya.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="90">
+                <FrageSubjekt>Saturn verschlingt seinen Sohn (1819-1823)</FrageSubjekt>
+                <AntwortSubjekt>Francisco de Goya (1746-1828)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Saturn verschlingt seinen Sohn (1819-1823).png</ImagefileFrage>
+                <ImagefileAntwort>Francisco de Goya (1746-1828).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Saturn_Devouring_His_Son</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Francisco_de_Goya</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Francisco_Goya" class="extiw" title="w:en:Francisco Goya">&lt;span title="Spanish painter and printmaker (1746–1828)">Francisco Goya&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="91">
+                <FrageSubjekt>Die Jäger im Schnee (1565)</FrageSubjekt>
+                <AntwortSubjekt>Pieter Bruegel der Ältere (1525-1569)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Die Jäger im Schnee (1565).png</ImagefileFrage>
+                <ImagefileAntwort>Pieter Bruegel der Ältere (1525-1569).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Jäger_im_Schnee</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pieter_Bruegel_der_Ältere</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pieter_Bruegel_the_Elder" class="extiw" title="w:en:Pieter Bruegel the Elder">&lt;span title="Flemish painter (1526–1569)">Pieter Brueghel the Elder&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pieter_Bruegel_the_Elder" class="extiw" title="w:en:Pieter Bruegel the Elder">&lt;span title="Flemish painter (1526–1569)">Pieter Brueghel the Elder&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer,_ca._1566_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="92">
+                <FrageSubjekt>Bauernhochzeit (1567)</FrageSubjekt>
+                <AntwortSubjekt>Pieter Bruegel der Ältere (1525-1569)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Bauernhochzeit (1567).png</ImagefileFrage>
+                <ImagefileAntwort>Pieter Bruegel der Ältere (1525-1569).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Die_Bauernhochzeit</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pieter_Bruegel_der_Ältere</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pieter_Bruegel_the_Elder" class="extiw" title="w:en:Pieter Bruegel the Elder">&lt;span title="Flemish painter (1526–1569)">Pieter Brueghel the Elder&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Pieter_Bruegel_the_Elder" class="extiw" title="w:en:Pieter Bruegel the Elder">&lt;span title="Flemish painter (1526–1569)">Pieter Brueghel the Elder&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer,_ca._1566_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="93">
+                <FrageSubjekt>Sixtinische Madonna (1512)</FrageSubjekt>
+                <AntwortSubjekt>Raffael (1483-1520)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Sixtinische Madonna (1512).png</ImagefileFrage>
+                <ImagefileAntwort>Raffael (1483-1520).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Sixtinische_Madonna</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Raffael</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Raphael" class="extiw" title="w:en:Raphael">&lt;span title="Italian painter and architect (1483–1520)">Raphael&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Raphael" class="extiw" title="w:en:Raphael">&lt;span title="Italian painter and architect (1483–1520)">Raphael&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_(Gemäldegalerie_Alter_Meister,_Dresden,_1513-14._Óleo_sobre_lienzo,_265_x_196_cm).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="94">
+                <FrageSubjekt>Venus von Urbino (1538)</FrageSubjekt>
+                <AntwortSubjekt>Tizian (1488_1490-1576)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Venus von Urbino (1538).png</ImagefileFrage>
+                <ImagefileAntwort>Tizian (1488_1490-1576).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Venus_von_Urbino</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Tizian</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Titian" class="extiw" title="w:en:Titian">&lt;span title="Italian painter (c.1490–1576)">Titian&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Titian" class="extiw" title="w:en:Titian">&lt;span title="Italian painter (c.1490–1576)">Titian&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Tizian_-_Venus_von_Urbino.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Tizian_090.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="95">
+                <FrageSubjekt>Ein Begräbnis in Ornans (1849-1850)</FrageSubjekt>
+                <AntwortSubjekt>Gustave Courbet (1819-1877)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ein Begräbnis in Ornans (1849-1850).png</ImagefileFrage>
+                <ImagefileAntwort>Gustave Courbet (1819-1877).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ein_Begräbnis_in_Ornans</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustave_Courbet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustave_Courbet" class="extiw" title="w:en:Gustave Courbet">&lt;span title="French painter (1819–1877)">Gustave Courbet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Nadar" class="extiw" title="w:en:Nadar">&lt;span title="French photographer and balloonist (1820–1910)">Nadar&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Gustave_Courbet.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="96">
+                <FrageSubjekt>Der Ursprung der Welt (1866)</FrageSubjekt>
+                <AntwortSubjekt>Gustave Courbet (1819-1877)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Der Ursprung der Welt (1866).png</ImagefileFrage>
+                <ImagefileAntwort>Gustave Courbet (1819-1877).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Der_Ursprung_der_Welt_(Gemälde)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustave_Courbet</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustave_Courbet" class="extiw" title="w:en:Gustave Courbet">&lt;span title="French painter (1819–1877)">Gustave Courbet&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Origin-of-the-World.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="97">
+                <FrageSubjekt>Straße in Paris, Regenwetter (1877)</FrageSubjekt>
+                <AntwortSubjekt>Gustave Caillebotte (1848-1894)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Straße in Paris, Regenwetter (1877).png</ImagefileFrage>
+                <ImagefileAntwort>Gustave Caillebotte (1848-1894).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Straße_in_Paris_an_einem_regnerischen_Tag</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gustave_Caillebotte</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustave_Caillebotte" class="extiw" title="w:en:Gustave Caillebotte">&lt;span title="French painter">Gustave Caillebotte&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gustave_Caillebotte" class="extiw" title="w:en:Gustave Caillebotte">&lt;span title="French painter">Gustave Caillebotte&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Caillebotteautoportrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="98">
+                <FrageSubjekt>Arrangement in Grau und Schwarz Nr. 1 (1872)</FrageSubjekt>
+                <AntwortSubjekt>James McNeill Whistler (1834-1903)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Arrangement in Grau und Schwarz Nr. 1 (1872).png</ImagefileFrage>
+                <ImagefileAntwort>James McNeill Whistler (1834-1903).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Arrangement_in_Grau_und_Schwarz%3A_Porträt_der_Mutter_des_Künstlers</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/James_McNeill_Whistler</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:James_McNeill_Whistler" class="extiw" title="w:en:James McNeill Whistler">&lt;span title="American painter (1834-1903)">James McNeill Whistler&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:James_McNeill_Whistler" class="extiw" title="w:en:James McNeill Whistler">&lt;span title="American painter (1834-1903)">James McNeill Whistler&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Whistler_Selbstporträt.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="99">
+                <FrageSubjekt>Christina’s World (1948)</FrageSubjekt>
+                <AntwortSubjekt>Andrew Wyeth (1917-2009)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Christina’s World (1948).png</ImagefileFrage>
+                <ImagefileAntwort>Andrew Wyeth (1917-2009).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Christina%27s_World</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Andrew_Wyeth</InfoURLAntwort>
+                <ImageFrageAuthor>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Fair use[//en.wikipedia.org/wiki/File:Christinasworld.jpg]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Eric_Draper" class="extiw" title="w:en:Eric Draper">&lt;span title="American photographer">Eric Draper&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://en.wikipedia.org/wiki/File:Christinasworld.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Andrew_Wyeth_Nov07.JPG</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="100">
+                <FrageSubjekt>Caféterrasse am Abend (1888)</FrageSubjekt>
+                <AntwortSubjekt>Vincent van Gogh (1853-1890)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Caféterrasse am Abend (1888).png</ImagefileFrage>
+                <ImagefileAntwort>Vincent van Gogh (1853-1890).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Caféterrasse_am_Abend</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Vincent_van_Gogh" class="extiw" title="w:en:Vincent van Gogh">&lt;span title="Dutch painter (1853–1890)">Vincent van Gogh&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_(1853-1890)_Caféterras_bij_nacht_(place_du_Forum)_Kröller-Müller_Museum_Otterlo_23-8-2016_13-35-40.JPG</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>
