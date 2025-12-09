@@ -533,30 +533,6 @@
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="23">
-                <FrageSubjekt>Dikeni Salifou</FrageSubjekt>
-                <AntwortSubjekt>40</AntwortSubjekt>
-                <SubjektPrefixFrage></SubjektPrefixFrage>
-                <SubjektPrefixAntwort></SubjektPrefixAntwort>
-                <ImagefileFrage>Dikeni Salifou.png</ImagefileFrage>
-                <ImagefileAntwort></ImagefileAntwort>
-                <InfoURLFrage>https://en.wikipedia.org/wiki/Dikeni_Salifou</InfoURLFrage>
-                <InfoURLAntwort></InfoURLAntwort>
-                <ImageFrageAuthor></ImageFrageAuthor>
-                <ImageFrageLizenz></ImageFrageLizenz>
-                <ImageAntwortAuthor></ImageAntwortAuthor>
-                <ImageAntwortLizenz></ImageAntwortLizenz>
-                <WikiPageFraVers></WikiPageFraVers>
-                <WikiPageAntVers></WikiPageAntVers>
-                <ExcludeAereaFra>128,278,65,27,0,white,0</ExcludeAereaFra>
-                <ExcludeAereaAnt></ExcludeAereaAnt>
-                <ImageFrageBildDescription></ImageFrageBildDescription>
-                <ImageAntwortBildDescription></ImageAntwortBildDescription>
-                <ImageFrageUrl></ImageFrageUrl>
-                <ImageAntwortUrl></ImageAntwortUrl>
-                <ArrowDescFra></ArrowDescFra>
-                <ArrowDescAnt></ArrowDescAnt>
-            </Übung>
-            <Übung nummer="24">
                 <FrageSubjekt>Markus Kolke</FrageSubjekt>
                 <AntwortSubjekt>25</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -580,7 +556,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="25">
+            <Übung nummer="24">
                 <FrageSubjekt>Salim Musah</FrageSubjekt>
                 <AntwortSubjekt>29</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -604,7 +580,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="26">
+            <Übung nummer="25">
                 <FrageSubjekt>Victor Boniface</FrageSubjekt>
                 <AntwortSubjekt>44</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -622,6 +598,78 @@
                 <ExcludeAereaFra></ExcludeAereaFra>
                 <ExcludeAereaAnt></ExcludeAereaAnt>
                 <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Boniface.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="26">
+                <FrageSubjekt>Cameron Puertas</FrageSubjekt>
+                <AntwortSubjekt>18</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Cameron Puertas.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Cameron_Puertas</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Sidney.Cortez[//commons.wikimedia.org/w/index.php?title=User:Sidney.Cortez&amp;amp;action=edit&amp;amp;redlink=1]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Cameron_Puertas_USG_2024.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="27">
+                <FrageSubjekt>Stefan Smarkalev</FrageSubjekt>
+                <AntwortSubjekt>37</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Stefan Smarkalev.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://www.transfermarkt.de/stefan-smarkalev/profil/spieler/1025989</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="28">
+                <FrageSubjekt>Karim Coulibaly</FrageSubjekt>
+                <AntwortSubjekt>31</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Karim Coulibaly.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Karim_Coulibaly_(Fußballspieler,_2007)</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl></ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
