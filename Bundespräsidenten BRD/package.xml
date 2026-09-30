@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Frage nach Regierungszeit" hideAuthorByQuestion="false" name="Bundespräsideenten Deutschland" sequentiell="false" umgekehrt="true">
+        <MainÜbungsliste>
+            <FrageText>Wannn war [FrageSubjekt] Bundespräsident?</FrageText>
+            <FrageTextUmgekehrt>[FrageSubjekt] war wer Bundespräsident?</FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>Theodor Heuss</FrageSubjekt>
+                <AntwortSubjekt>von (1949–1959)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Theodor Heuss.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Theodor_Heuss</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;div class="fn value">
+Unknown author&lt;span style="display: none;">Unknown author&lt;/span>&lt;/div>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>316,858,138,54,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1983-098-20a,_Heuss.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Heinrich Lübke</FrageSubjekt>
+                <AntwortSubjekt>von (1959–1969)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Heinrich Lübke.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Heinrich_Lübke</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;div class="fn value">
+Unknown author&lt;span style="display: none;">Unknown author&lt;/span>&lt;/div>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,0,493,0,0,black,1|242,848,71,47,0,black,1|497,845,63,56,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1994-034-22A,_Heinrich_Lübke.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Gustav Heinemann</FrageSubjekt>
+                <AntwortSubjekt>von  (1969–1974)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gustav Heinemann.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Gustav_Heinemann</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;div class="fn value">
+Bauer, Georg&lt;/div>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>299,842,122,72,0,black,1|518,850,67,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0037,_Gustav_Heinemann.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Walter Scheel</FrageSubjekt>
+                <AntwortSubjekt>von  (1974–1979)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Walter Scheel.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Walter_Scheel</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;div class="fn value">
+Unknown author&lt;span style="display: none;">Unknown author&lt;/span>&lt;/div>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,0,257,0,0,black,1|232,843,92,40,0,black,1|535,842,41,47,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-047-20,_Walter_Scheel.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Karl Carstens</FrageSubjekt>
+                <AntwortSubjekt>von  (1979–1984)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Karl Carstens.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Karl_Carstens</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://www.wikidata.org/wiki/Q18508147" class="extiw" title="d:Q18508147">&lt;span title="German photographer">Engelbert Reineke&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>254,840,109,48,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Karl_Carstens_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Richard von Weizsäcker</FrageSubjekt>
+                <AntwortSubjekt>von  (1984–1994)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Richard von Weizsäcker.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Richard_von_Weizsäcker</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;div class="fn value">
+Unknown author&lt;span style="display: none;">Unknown author&lt;/span>&lt;/div>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>212,880,94,28,0,black,1|479,842,51,48,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1991-039-11,_Richard_v._Weizsäcker.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Roman Herzog</FrageSubjekt>
+                <AntwortSubjekt>von  (1994–1999)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Roman Herzog.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Roman_Herzog</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Euku[//commons.wikimedia.org/wiki/User:Euku]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>501,858,163,70,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Roman_Herzog_2012.JPG</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Johannes Rau</FrageSubjekt>
+                <AntwortSubjekt>von  (1999–2004)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Johannes Rau.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Johannes_Rau</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Johannes Liebmann[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>271,843,93,51,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johannes_rau_2004-05-16_berlin_(1).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Horst Köhler</FrageSubjekt>
+                <AntwortSubjekt>von (2004-2020)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Horst Köhler.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Horst_Köhler</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>International Monetary Fund[https://en.wikipedia.org/wiki/International_Monetary_Fund]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>138,539,86,39,0,black,1|384,538,39,27,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Horst_Köhler.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Christian Wulff</FrageSubjekt>
+                <AntwortSubjekt>von  (2010–2012)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Christian Wulff.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Christian_Wulff</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Laurence Chaperon[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY 2.0[https://creativecommons.org/licenses/by/2.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>324,842,281,61,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Christian_Wulff_crop.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Joachim Gauck</FrageSubjekt>
+                <AntwortSubjekt>von  (2012–2017)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Joachim Gauck.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Joachim_Gauck</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Superbass[//commons.wikimedia.org/wiki/User:Superbass]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>215,746,107,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:2023-11-28-Joachim_Gauck-Maischberger-1624.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Frank-Walter Steinmeier</FrageSubjekt>
+                <AntwortSubjekt>seit 2017</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Frank-Walter Steinmeier.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Frank-Walter_Steinmeier</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;span typeof="mw:File">&lt;span>&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Pictogram-voting_question.svg/20px-Pictogram-voting_question.svg.png" decoding="async" width="15" height="15" class="mw-file-element" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Pictogram-voting_question.svg/40px-Pictogram-voting_question.svg.png 1.5x" data-file-width="250" data-file-height="250">&lt;/span>&lt;/span>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>284,612,163,42,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:thumbnail.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>Horst Köhler</FrageSubjekt>
+                <AntwortSubjekt>von  (2004-2010)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage></ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Horst_K%C3%B6hler</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

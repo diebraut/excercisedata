@@ -1,0 +1,801 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Frage nach Rückennummer" hideAuthorByQuestion="false" name="Team Werder Bremen 26-27" sequentiell="false" umgekehrt="true">
+        <MainÜbungsliste>
+            <FrageText>Welche Rückennummer hat [FrageSubjekt]?</FrageText>
+            <FrageTextUmgekehrt>Wer trägt die Rückennummer [FrageSubjekt]?</FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>Karl Hein (24)</FrageSubjekt>
+                <AntwortSubjekt>1</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Karl Hein (24).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Karl_Hein_(Fußballspieler)</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Supporterhéninois[//commons.wikimedia.org/w/index.php?title=User:Supporterh%C3%A9ninois&amp;amp;action=edit&amp;amp;redlink=1]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:RC_Lens_-_Arsenal_FC_(03-10-2023)_6.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Olivier Deman (26)</FrageSubjekt>
+                <AntwortSubjekt>2</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Olivier Deman (26).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Olivier_Deman</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>11,240,183,28,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Oskar Wójcik (23)</FrageSubjekt>
+                <AntwortSubjekt>3</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Oskar Wójcik (23).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Oskar_Wójcik</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>5,223,168,20,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Niklas Stark (31)</FrageSubjekt>
+                <AntwortSubjekt>4</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Niklas Stark (31).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Niklas_Stark</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Steindy[//commons.wikimedia.org/wiki/User:Steindy]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Hertha_BSC_vs._West_Ham_United_20190731_(029).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Amos Pieper (28)</FrageSubjekt>
+                <AntwortSubjekt>5</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Amos Pieper (28).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Amos_Pieper</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>2,218,185,24,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Jens Stage (29)</FrageSubjekt>
+                <AntwortSubjekt>6</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Jens Stage (29).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jens_Stage</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>4,227,186,19,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Mitchell Weiser (32)</FrageSubjekt>
+                <AntwortSubjekt>8</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Mitchell Weiser (32).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Mitchell_Weiser</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Fuguito[//commons.wikimedia.org/wiki/User:Fuguito]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Mitchell-Weiser-2018-08-19.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Keke Topp (22)</FrageSubjekt>
+                <AntwortSubjekt>9</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Keke Topp (22).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Keke_Topp</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>8,220,180,27,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Niclas Füllkrug (33)</FrageSubjekt>
+                <AntwortSubjekt>10</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Niclas Füllkrug (33).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Niclas_Füllkrug</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Silesia711[//commons.wikimedia.org/wiki/User:Silesia711]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:NiclasFüllkrug_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Justin Njinmah (25)</FrageSubjekt>
+                <AntwortSubjekt>11</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Justin Njinmah (25).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Justin_Njinmah</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Sandro Halank[//commons.wikimedia.org/wiki/User:Sandro_Halank]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:2022-11-11_Borussia_Dortund_II_gegen_FC_Erzgebirge_Aue_(3._Liga_2022-23)_by_Sandro_Halank–073.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Arthur Augusto de Matos Soares (23)</FrageSubjekt>
+                <AntwortSubjekt>13</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Arthur Augusto de Matos Soares (23).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Arthur_(Fußballspieler,_2003)</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Fuguito[//commons.wikimedia.org/wiki/User:Fuguito]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Arthur_(2026).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Senne Lynen (27)</FrageSubjekt>
+                <AntwortSubjekt>14</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Senne Lynen (27).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Senne_Lynen</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Supporterhéninois[//commons.wikimedia.org/w/index.php?title=User:Supporterh%C3%A9ninois&amp;amp;action=edit&amp;amp;redlink=1]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:RC_Lens_-_Union-Saint-Gilloise_(05-08-2020)_11.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>Ludovit Reis (26)</FrageSubjekt>
+                <AntwortSubjekt>15</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ludovit Reis (26).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ludovit_Reis</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Lanthan2003[//commons.wikimedia.org/w/index.php?title=User:Lanthan2003&amp;amp;action=edit&amp;amp;redlink=1]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:2025-03-05_Ludovit_Reis_HSV_pic2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt>Moussa Ndiaye (24)</FrageSubjekt>
+                <AntwortSubjekt>16</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Moussa Ndiaye (24).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Moussa_Ndiaye</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Abdoulaye GUEYE99[//commons.wikimedia.org/w/index.php?title=User:Abdoulaye_GUEYE99&amp;amp;action=edit&amp;amp;redlink=1]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Moussa_Ndiaye_en_2019.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt>Marco Grüll (28)</FrageSubjekt>
+                <AntwortSubjekt>17</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Marco Grüll (28).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Marco_Grüll</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Steindy[//commons.wikimedia.org/wiki/User:Steindy]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_October_2019_(31).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="16">
+                <FrageSubjekt>Eren Dinkçi (24)</FrageSubjekt>
+                <AntwortSubjekt>18</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Eren Dinkçi (24).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Eren_Dinkçi</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Silesia711[//commons.wikimedia.org/wiki/User:Silesia711]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Eren_Dinkci_(2021).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="17">
+                <FrageSubjekt>Kenny Emmanuel Quetant (20)</FrageSubjekt>
+                <AntwortSubjekt>19</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Kenny Emmanuel Quetant (20).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Kenny_Quetant</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>8,222,196,23,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="18">
+                <FrageSubjekt>Chuki (22)</FrageSubjekt>
+                <AntwortSubjekt>20</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Chuki (22).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Chuki_(Fußballspieler)</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>5,217,193,24,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="19">
+                <FrageSubjekt>Dawid Kownacki (29)</FrageSubjekt>
+                <AntwortSubjekt>21</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Dawid Kownacki (29).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Dawid_Kownacki</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Министерство спорта Республики Татарстан[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Poland_vs_Colombia_2018_World_Cup_33_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="20">
+                <FrageSubjekt>Dariusz Stalmach (20)</FrageSubjekt>
+                <AntwortSubjekt>23</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Dariusz Stalmach (20).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Dariusz_Stalmach</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>4,221,177,26,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="21">
+                <FrageSubjekt>Markus Kolke (36)</FrageSubjekt>
+                <AntwortSubjekt>25</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Markus Kolke (36).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Markus_Kolke</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>4,236,172,25,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="22">
+                <FrageSubjekt>Cedric Itten (29)</FrageSubjekt>
+                <AntwortSubjekt>26</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Cedric Itten (29).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Cedric_Itten</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Pierre.berendes[//commons.wikimedia.org/w/index.php?title=User:Pierre.berendes&amp;amp;action=edit&amp;amp;redlink=1]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:YB_ist_zum_17._Mal_in_der_Klubgeschichte_Schweizer_Meister!_(Cedric_Itten).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="23">
+                <FrageSubjekt>Felix Agu (26)</FrageSubjekt>
+                <AntwortSubjekt>27</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Felix Agu (26).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Felix_Agu</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Silesia711[//commons.wikimedia.org/wiki/User:Silesia711]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:FelixAgu.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="24">
+                <FrageSubjekt>Skelly Alvero (24)</FrageSubjekt>
+                <AntwortSubjekt>28</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Skelly Alvero (24).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Skelly_Alvero</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>5,218,163,30,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="25">
+                <FrageSubjekt>Salim Musah (20)</FrageSubjekt>
+                <AntwortSubjekt>29</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Salim Musah (20).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Salim_Musah</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>7,220,160,28,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="26">
+                <FrageSubjekt>Alexander Schlager (30)</FrageSubjekt>
+                <AntwortSubjekt>30</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Alexander Schlager (30).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Alexander_Schlager</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Werner100359[//commons.wikimedia.org/wiki/User:Werner100359]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Blau-Weiß_Linz_(2023-09-23)_47.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="27">
+                <FrageSubjekt>Marco Friedl (28)</FrageSubjekt>
+                <AntwortSubjekt>32</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Marco Friedl (28).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Marco_Friedl</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Steindy[//commons.wikimedia.org/wiki/User:Steindy]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Austria_national_under-21_football_team_-_Teamcamp_June_2017_(053).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="28">
+                <FrageSubjekt>Mick Schmetgens (19)</FrageSubjekt>
+                <AntwortSubjekt>33</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Mick Schmetgens (19).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Mick_Schmetgens</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>5,219,168,20,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="29">
+                <FrageSubjekt>Stefan Smarkalev (19)</FrageSubjekt>
+                <AntwortSubjekt>37</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Stefan Smarkalev (19).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Werder_Bremen</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>11,253,153,23,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="30">
+                <FrageSubjekt>Paul Erevbenagie (19)</FrageSubjekt>
+                <AntwortSubjekt>38</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Paul Erevbenagie (19).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Paul_Erevbenagie</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>5,216,174,26,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="31">
+                <FrageSubjekt>Youri Regeer (23)</FrageSubjekt>
+                <AntwortSubjekt>44</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Youri Regeer (23).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Youri_Regeer</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Mtjonenfa[//commons.wikimedia.org/wiki/User:Mtjonenfa]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Youri_Regeer.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="32">
+                <FrageSubjekt>Darwin Soylu (34)</FrageSubjekt>
+                <AntwortSubjekt>34</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Darwin Soylu (34).png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Werder_Bremen</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>2,256,182,28,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="33">
+                <FrageSubjekt>Daniel Thioune</FrageSubjekt>
+                <AntwortSubjekt>Trainer</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Daniel Thioune.png</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Daniel_Thioune</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Fuguito[//commons.wikimedia.org/wiki/User:Fuguito]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Daniel_Thioune.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

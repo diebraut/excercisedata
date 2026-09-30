@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Chronologische Reihenfolge" hideAuthorByQuestion="false" name="Bundeskanzler BRD" sequentiell="true" umgekehrt="false">
+        <MainÜbungsliste>
+            <FrageText>Wer regierte [SubjektPrefixFrage] [FrageSubjekt]?</FrageText>
+            <FrageTextUmgekehrt></FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>zuerst</FrageSubjekt>
+                <AntwortSubjekt>Konrad Adenauer von 1949 bis 1963</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage></ImagefileFrage>
+                <ImagefileAntwort>Konrad Adenauer.jpg</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Konrad_Adenauer</InfoURLAntwort>
+                <ImageFrageAuthor>Young, Katherine</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers>18.11.2023</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F078072-0004,_Konrad_Adenauer.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg/220px-Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Konrad Adenauer</FrageSubjekt>
+                <AntwortSubjekt>Ludwig Erhard von 1963 bis 1966</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Konrad Adenauer.jpg</ImagefileFrage>
+                <ImagefileAntwort>Ludwig Erhard.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Konrad_Adenauer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Ludwig_Erhard</InfoURLAntwort>
+                <ImageFrageAuthor>Young, Katherine</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers>18.11.2023</WikiPageFraVers>
+                <WikiPageAntVers>19.12.2017</WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F078072-0004,_Konrad_Adenauer.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag,_Bestanddeelnr_916-1325_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg/220px-Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Ludwig Erhard</FrageSubjekt>
+                <AntwortSubjekt>Kurt Georg Kiesinger von 1966 bis 1969</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ludwig Erhard.jpg</ImagefileFrage>
+                <ImagefileAntwort>Kurt Georg Kiesinger.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ludwig_Erhard</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Kurt_Georg_Kiesinger</InfoURLAntwort>
+                <ImageFrageAuthor>Eric Koch [//commons.wikimedia.org/wiki/Category:Eric_Koch]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Lothar Schaack [https://www.wikidata.org/wiki/Q66104232]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers>19.12.2017</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag,_Bestanddeelnr_916-1325_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29.jpg/220px-Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag%2C_Bestanddeelnr_916-1325_%28cropped%29.jpg/220px-Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag%2C_Bestanddeelnr_916-1325_%28cropped%29.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Kurt Georg Kiesinger</FrageSubjekt>
+                <AntwortSubjekt>Willy Brandt von 1969 bis 1974</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Kurt Georg Kiesinger.jpg</ImagefileFrage>
+                <ImagefileAntwort>Willy Brandt.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Kurt_Georg_Kiesinger</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Willy_Brandt</InfoURLAntwort>
+                <ImageFrageAuthor>Lothar Schaack [https://www.wikidata.org/wiki/Q66104232]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers>12.05.2014</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F029561-0008,_Essen,_CDU-Bundestagswahlkongress_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29.jpg/220px-Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Willy Brandt</FrageSubjekt>
+                <AntwortSubjekt>Walter Scheel von 1974 bis 1974 (10 Tage)</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Willy Brandt.jpg</ImagefileFrage>
+                <ImagefileAntwort>Walter Scheel.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Willy_Brandt</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Walter_Scheel</InfoURLAntwort>
+                <ImageFrageAuthor>Engelbert Reineke [https://www.wikidata.org/wiki/Q18508147]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor>unbekannt</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers>25.11.2014</WikiPageFraVers>
+                <WikiPageAntVers>08.01.2019</WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg/220px-Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Walter Scheel</FrageSubjekt>
+                <AntwortSubjekt>Helmut Schmidt von 1974 bis 1982</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Walter Scheel.jpg</ImagefileFrage>
+                <ImagefileAntwort>Helmut Schmidt.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Walter_Scheel</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Helmut_Schmidt</InfoURLAntwort>
+                <ImageFrageAuthor>unbekannt</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Hans Schafgans</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 2.0[https://creativecommons.org/licenses/by-sa/2.0]</ImageAntwortLizenz>
+                <WikiPageFraVers>08.01.2019</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-047-20,_Walter_Scheel.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bundeskanzler_Helmut_Schmidt.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bundesarchiv_Bild_146-1989-047-20%2C_Walter_Scheel.jpg/220px-Bundesarchiv_Bild_146-1989-047-20%2C_Walter_Scheel.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Helmut Schmidt</FrageSubjekt>
+                <AntwortSubjekt>Helmut Kohl von 1982 bis 1998</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Helmut Schmidt.jpg</ImagefileFrage>
+                <ImagefileAntwort>Helmut Kohl.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Helmut_Schmidt</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Helmut_Kohl</InfoURLAntwort>
+                <ImageFrageAuthor>Hans Schafgans</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 2.0[https://creativecommons.org/licenses/by-sa/2.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Christian Lambiotte [https://www.wikidata.org/wiki/Q99970903]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers>20.09.2024</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bundeskanzler_Helmut_Schmidt.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Helmut_Kohl_(1996).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Bundeskanzler_Helmut_Schmidt.jpg/220px-Bundeskanzler_Helmut_Schmidt.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Helmut Kohl</FrageSubjekt>
+                <AntwortSubjekt>Gerhard Schröder von 1998 bis 2005</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Helmut Kohl.jpg</ImagefileFrage>
+                <ImagefileAntwort>Gerhard Schröder.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Helmut_Kohl</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Gerhard_Schr%C3%B6der</InfoURLAntwort>
+                <ImageFrageAuthor>Christian Lambiotte [https://www.wikidata.org/wiki/Q99970903]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>unbekannt</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers>20.09.2024</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Helmut_Kohl_(1996).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Wahlkampffoto_Schr%C3%B6der_CL_2005_%28cropped%29.jpg/170px-Wahlkampffoto_Schr%C3%B6der_CL_2005_%28cropped%29.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Helmut_Kohl_%281996%29.jpg/220px-Helmut_Kohl_%281996%29.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Gerhard Schröder</FrageSubjekt>
+                <AntwortSubjekt>Angela Merkel von 2005 bis 2021</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gerhard Schröder.jpg</ImagefileFrage>
+                <ImagefileAntwort>Angela Merkel.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Gerhard_Schr%C3%B6der</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Angela_Merkel</InfoURLAntwort>
+                <ImageFrageAuthor>unbekannt</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Raimond Spekking [https://www.wikidata.org/wiki/Q108103612]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers>15.03.2024</WikiPageFraVers>
+                <WikiPageAntVers>15.03.2024</WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Wahlkampffoto_Schröder_CL_2005_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Angela_Merkel_2023.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Wahlkampffoto_Schr%C3%B6der_CL_2005_%28cropped%29.jpg/170px-Wahlkampffoto_Schr%C3%B6der_CL_2005_%28cropped%29.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Angela Merkel</FrageSubjekt>
+                <AntwortSubjekt>Olaf Scholz von 2021 bis 2025</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Angela Merkel.jpg</ImagefileFrage>
+                <ImagefileAntwort>Olaf Scholz.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Angela_Merkel</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Olaf_Scholz</InfoURLAntwort>
+                <ImageFrageAuthor>Raimond Spekking [https://www.wikidata.org/wiki/Q108103612]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Vlada Republike Slovenije [https://www.flickr.com/people/141163381@N04]</ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers>15.03.2024</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Angela_Merkel_2023.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Olaf_Scholz_2024.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Angela_Merkel_2023.jpg/220px-Angela_Merkel_2023.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Olaf Scholz</FrageSubjekt>
+                <AntwortSubjekt>Friedrich Merz von 2025 bis jetzt.</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Olaf Scholz.jpg</ImagefileFrage>
+                <ImagefileAntwort>Friedrich Merz.jpg</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Olaf_Scholz</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Friedrich_Merz</InfoURLAntwort>
+                <ImageFrageAuthor>Vlada Republike Slovenije [https://www.flickr.com/people/141163381@N04]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain</ImageFrageLizenz>
+                <ImageAntwortAuthor>Sandro Halank, Wikimedia Commons[//commons.wikimedia.org/wiki/User:Sandro_Halank]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers>07.08.2024</WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Olaf_Scholz_2024.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_by_Sandro_Halank–076_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Olaf_Scholz_2024.jpg/220px-Olaf_Scholz_2024.jpg</ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Friedrich Merz</FrageSubjekt>
+                <AntwortSubjekt>derzeitiger Amtsträger</AntwortSubjekt>
+                <SubjektPrefixFrage>nach</SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Friedrich Merz.jpg</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Friedrich_Merz</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Sandro Halank, Wikimedia Commons[//commons.wikimedia.org/wiki/User:Sandro_Halank]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_by_Sandro_Halank–076_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

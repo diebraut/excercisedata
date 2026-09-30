@@ -1,0 +1,537 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Name des Weltmeisters " hideAuthorByQuestion="false" name="Fußballweltmeister" sequentiell="false" umgekehrt="false">
+        <MainÜbungsliste>
+            <FrageText>Wer war Weltmeister im Jahr [FrageSubjekt]</FrageText>
+            <FrageTextUmgekehrt></FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>1930</FrageSubjekt>
+                <AntwortSubjekt>Uruguay (Argentinien)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1930.png</ImagefileFrage>
+                <ImagefileAntwort>Uruguay (Argentinien).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1930</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1930</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown author&lt;span style="display: none;">Unknown author&lt;/span>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>237,438,242,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>303,192,32,30,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Chile_v_Francia,_Los_Sports,_1930-08-01_(386)_02.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>1934</FrageSubjekt>
+                <AntwortSubjekt>Italien (Tschechoslowakei)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1934.png</ImagefileFrage>
+                <ImagefileAntwort>Italien (Tschechoslowakei).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1934</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1934</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Italian Football Federation[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>262,537,243,46,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>301,473,34,19,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Frantisek_planicka_x_gianpiero_combi.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>1938</FrageSubjekt>
+                <AntwortSubjekt>Italien (Ungarn)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1938.png</ImagefileFrage>
+                <ImagefileAntwort>Italien (Ungarn).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1938</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1938</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Arquivo Tricolor[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>264,570,365,46,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>166,333,28,19,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Leônidas_da_Silva.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>1950</FrageSubjekt>
+                <AntwortSubjekt>Uruguay (Brasilien)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1950.png</ImagefileFrage>
+                <ImagefileAntwort>Uruguay (Brasilien).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1950</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1950</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>243,569,249,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>299,235,28,28,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>1954</FrageSubjekt>
+                <AntwortSubjekt>BR Deutschland (Ungarn)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1954.png</ImagefileFrage>
+                <ImagefileAntwort>BR Deutschland (Ungarn).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1954</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1954</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Florian K.[http://de.worldcupwiki.org/index.php/Benutzer:Florian_K]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 2.5[https://creativecommons.org/licenses/by-sa/2.5]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>287,633,392,50,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>300,245,27,37,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Weltmeisterzug_1954.JPG</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>1958</FrageSubjekt>
+                <AntwortSubjekt>Brasilien (Schweden)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1958.png</ImagefileFrage>
+                <ImagefileAntwort>Brasilien (Schweden).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1958</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1958</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Charlie Raasum[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>267,500,273,47,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>295,205,30,27,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Pelé_vs_swedish_defenders_1958.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>1962</FrageSubjekt>
+                <AntwortSubjekt>Brasilien (Tschechoslowakei)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1962.png</ImagefileFrage>
+                <ImagefileAntwort>Brasilien (Tschechoslowakei).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1962</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1962</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>257,512,265,46,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>1966</FrageSubjekt>
+                <AntwortSubjekt>England (BR Deutschland)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1966.png</ImagefileFrage>
+                <ImagefileAntwort>England (BR Deutschland).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1966</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1966</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Mat macwilliam[https://en.wikipedia.org/wiki/User:Mat_macwilliam]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>257,624,266,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>301,245,27,30,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Champions_statue.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>1970</FrageSubjekt>
+                <AntwortSubjekt>Brasilien (Italien)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1970.png</ImagefileFrage>
+                <ImagefileAntwort>Brasilien (Italien).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1970</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1970</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>236,585,246,46,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>1974</FrageSubjekt>
+                <AntwortSubjekt>BR Deutschland (Niederlande)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1974.png</ImagefileFrage>
+                <ImagefileAntwort>BR Deutschland (Niederlande).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1974</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1974</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Bert Verhoeff / Anefo[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>200,626,387,37,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>298,219,28,23,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Finale_wereldkampioenschap_voetbal_1974_in_Munchen,_West_Duitsland_tegen_Nederla,_Bestanddeelnr_927-3100.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>1978</FrageSubjekt>
+                <AntwortSubjekt>Argentinien (Niederlande)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1978.png</ImagefileFrage>
+                <ImagefileAntwort>Argentinien (Niederlande).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1978</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1978</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>ownwork[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[http://creativecommons.org/licenses/by-sa/3.0/]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>213,603,262,38,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>300,247,26,22,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:ESMA_2.JPG</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>1982</FrageSubjekt>
+                <AntwortSubjekt>Italien (BR Deutschland)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1982.png</ImagefileFrage>
+                <ImagefileAntwort>Italien (BR Deutschland).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1982</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1982</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>264,619,236,50,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>1986</FrageSubjekt>
+                <AntwortSubjekt>Argentinien (BR Deutschland)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1986.png</ImagefileFrage>
+                <ImagefileAntwort>Argentinien (BR Deutschland).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1986</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1986</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown author&lt;span style="display: none;">Unknown author&lt;/span>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>264,623,315,48,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>296,216,32,22,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Argentina_germany_entering.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt>1990</FrageSubjekt>
+                <AntwortSubjekt>Deutschland (Argentinien)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1990.png</ImagefileFrage>
+                <ImagefileAntwort>Deutschland (Argentinien).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1990</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1990</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>235,500,325,45,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt>1994</FrageSubjekt>
+                <AntwortSubjekt>Brasilien (Italien)_02</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1994.png</ImagefileFrage>
+                <ImagefileAntwort>Brasilien (Italien)_02.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1994</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1994</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>241,514,229,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="16">
+                <FrageSubjekt>1998</FrageSubjekt>
+                <AntwortSubjekt>Frankreich (Brasilien)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>1998.png</ImagefileFrage>
+                <ImagefileAntwort>Frankreich (Brasilien).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1998</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1998</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>289,489,291,49,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="17">
+                <FrageSubjekt>2002</FrageSubjekt>
+                <AntwortSubjekt>Brasilien (Deutschland)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>2002.png</ImagefileFrage>
+                <ImagefileAntwort>Brasilien (Deutschland).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2002</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2002</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>269,465,248,42,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="18">
+                <FrageSubjekt>2006</FrageSubjekt>
+                <AntwortSubjekt>Italien (Frankreich)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>2006.png</ImagefileFrage>
+                <ImagefileAntwort>Italien (Frankreich).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2006</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2006</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>297,482,230,48,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="19">
+                <FrageSubjekt>2010</FrageSubjekt>
+                <AntwortSubjekt>Spanien (Niederlande)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>2010.png</ImagefileFrage>
+                <ImagefileAntwort>Spanien (Niederlande).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2010</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2010</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>252,484,241,40,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="20">
+                <FrageSubjekt>2014</FrageSubjekt>
+                <AntwortSubjekt>Deutschland (Argentinien)_02</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>2014.png</ImagefileFrage>
+                <ImagefileAntwort>Deutschland (Argentinien)_02.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2014</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2014</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>copa2014.gov.br[http://www.copa2014.gov.br/]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY 3.0[https://creativecommons.org/licenses/by/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>280,507,294,44,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Germany_and_Argentina_face_off_in_the_final_of_the_World_Cup_2014_-2014-07-13_(45).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="21">
+                <FrageSubjekt>2018</FrageSubjekt>
+                <AntwortSubjekt>Frankreich (Kroatien)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>2018.png</ImagefileFrage>
+                <ImagefileAntwort>Frankreich (Kroatien).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2018</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2018</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>Russian Presidential Press and Information Office[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>280,483,280,44,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>295,201,31,25,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:France_WC2018_final.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="22">
+                <FrageSubjekt>2022</FrageSubjekt>
+                <AntwortSubjekt>Argentinien (Frankreich)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>2022.png</ImagefileFrage>
+                <ImagefileAntwort>Argentinien (Frankreich).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2022</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2022</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>275,519,271,40,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Namen der Knochen des Armes und Hand" hideAuthorByQuestion="false" name="Namen der Hand und Armknochen" sequentiell="true" umgekehrt="false">
+        <MainÜbungsliste>
+            <FrageText>Wie heißt der gekennzeichnete Knochen?</FrageText>
+            <FrageTextUmgekehrt></FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>Arm_00</FrageSubjekt>
+                <AntwortSubjekt>Humerus (Oberarm)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Arm_00.png</ImagefileFrage>
+                <ImagefileAntwort>Arm_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Arm</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>25,170,154,49,0,black,1|108,558,63,5,0,yellow,1|0,526,117,152,0,black,1|113,625,48,9,0,yellow,1|180,194,30,7,0,yellow,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>9,539,113,119,0,black,1|118,626,44,6,0,black,1|121,557,52,8,0,black,1|170,190,79,10,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Human_arm_bones_diagram.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>194.84,151.55,0,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>194.84,151.55,0,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Arm_00</FrageSubjekt>
+                <AntwortSubjekt>Radius (Speiche)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Arm_00.png</ImagefileFrage>
+                <ImagefileAntwort>Arm_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Arm</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>15,170,154,49,0,black,1|9,539,113,119,0,black,1|170,192,79,7,0,black,1|121,557,52,8,0,black,1|117,623,43,10,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>118,626,44,6,0,black,1|121,557,52,8,0,black,1|37,610,77,41,0,black,1|30,176,136,35,0,black,1|171,191,79,9,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Human_arm_bones_diagram.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>143.39,664.22,-11,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>143.39,664.22,-11,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Arm_00</FrageSubjekt>
+                <AntwortSubjekt>Ulna (Elle)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Arm_00.png</ImagefileFrage>
+                <ImagefileAntwort>Arm_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Arm</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>15,170,154,49,0,black,1|9,539,113,119,0,black,1|170,192,79,7,0,black,1|118,626,44,6,0,black,1|121,557,52,8,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>118,626,44,6,0,black,1|121,557,52,8,0,black,1|31,172,141,47,0,black,1|9,541,108,47,0,black,1|171,192,80,8,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Human_arm_bones_diagram.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>90.06,658.61,0,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>90.06,658.61,0,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os scaphoideum (Kahnbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand#/media/File:Scheme_human_hand_bones-en.svg</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Scheme_human_hand_bones-en.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>326.66,801.42,-168,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>326.66,801.42,-168,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os lunatum (Mondbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>165.41,835.16,-25,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>165.41,835.16,-25,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os triquetrum (Dreiecksbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>127.80,809.91,-26,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>127.80,809.91,-26,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os pisiforme (Erbsenbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>113.74,723.55,58,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>113.74,723.55,58,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os trapezium (Großes Vieleckbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>396.25,741.75,-173,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>396.25,741.75,-173,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os trapezoideum (Kleines Vieleckbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>327.58,746.16,-137,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>327.58,746.16,-137,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os capitatum (Kopfbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>275.15,755.58,-145,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>275.15,755.58,-145,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Os hamatum (Hakenbein)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>158.80,699.26,43,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>158.80,699.26,43,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Ossa metacarpi (Mittelhandknochen)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>75.70,615.95,0,red,1.00|142.79,564.70,0,red,1.00|203.36,499.47,0,red,1.00|308.66,539.54,0,red,1.00|386.00,622.47,0,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>75.70,615.95,0,red,1.00|142.79,564.70,0,red,1.00|203.36,499.47,0,red,1.00|308.66,539.54,0,red,1.00|386.00,622.47,0,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Phalanges proximales (Grundphalangen)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>16.06,451.01,0,red,1.00|98.99,355.03,0,red,1.00|211.75,289.80,0,red,1.00|330.09,325.21,0,red,1.00|446.57,489.22,0,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>16.06,451.01,0,red,1.00|98.99,355.03,0,red,1.00|211.75,289.80,0,red,1.00|330.09,325.21,0,red,1.00|446.57,489.22,0,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Phalanges mediae (Mittelphalangen)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>-8.39,345.71,0,red,1.00|76.63,199.41,0,red,1.00|203.36,138.84,0,red,1.00|341.27,168.66,0,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>-8.39,345.71,0,red,1.00|76.63,199.41,0,red,1.00|203.36,138.84,0,red,1.00|341.27,168.66,0,red,1.00</ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt>Hand_00</FrageSubjekt>
+                <AntwortSubjekt>Phalanges distales (Endphalangen)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hand_00.png</ImagefileFrage>
+                <ImagefileAntwort>Hand_00.png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Hand</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>LadyofHats[//commons.wikimedia.org/wiki/User:LadyofHats]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt>0,16,110,111,0,black,1|0,162,102,111,0,black,1|-2,435,50,116,0,black,1|-1,587,84,105,0,black,1|-6,753,135,118,0,black,1</ExcludeAereaAnt>
+                <ImageFrageBildDescription>Scheme_human_hand_bones</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>-16.77,308.44,-51,red,1.00|69.18,95.05,0,red,1.00|201.50,33.55,0,red,1.00|345.93,74.55,0,red,1.00|481.05,373.67,0,red,1.00</ArrowDescFra>
+                <ArrowDescAnt>-16.77,308.44,-51,red,1.00|69.18,95.05,0,red,1.00|201.50,33.55,0,red,1.00|345.93,74.55,0,red,1.00|481.05,373.67,0,red,1.00</ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

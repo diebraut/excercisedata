@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Daten>
-    <Übungen name="Bundeskanzler BRD" sequentiell="true" umgekehrt="true">
+    <Übungen frageType="Frage nach Regierungszeit" hideAuthorByQuestion="false" name="Bundeskanzler BRD" sequentiell="true" umgekehrt="true">
         <MainÜbungsliste>
             <FrageText>Wann war [FrageSubjekt] Bundeskanzler</FrageText>
             <FrageTextUmgekehrt>[FrageSubjekt] war wer Bundeskanzler?</FrageTextUmgekehrt>
@@ -25,6 +25,8 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg/220px-Bundesarchiv_B_145_Bild-F078072-0004%2C_Konrad_Adenauer.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="2">
                 <FrageSubjekt>Ludwig Erhard</FrageSubjekt>
@@ -47,10 +49,12 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag%2C_Bestanddeelnr_916-1325_%28cropped%29.jpg/220px-Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag%2C_Bestanddeelnr_916-1325_%28cropped%29.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="3">
                 <FrageSubjekt>Kurt Georg Kiesinger</FrageSubjekt>
-                <AntwortSubjekt>Von 1963 bis 1966</AntwortSubjekt>
+                <AntwortSubjekt>Von 1966 bis 1969</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
                 <SubjektPrefixAntwort></SubjektPrefixAntwort>
                 <ImagefileFrage>Kurt Georg Kiesinger.jpg</ImagefileFrage>
@@ -69,6 +73,8 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29.jpg/220px-Bundesarchiv_B_145_Bild-F029561-0008%2C_Essen%2C_CDU-Bundestagswahlkongress_%28cropped%29.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="4">
                 <FrageSubjekt>Willy Brandt</FrageSubjekt>
@@ -91,6 +97,8 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg/220px-Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="5">
                 <FrageSubjekt>Walter Scheel</FrageSubjekt>
@@ -113,6 +121,8 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bundesarchiv_Bild_146-1989-047-20%2C_Walter_Scheel.jpg/220px-Bundesarchiv_Bild_146-1989-047-20%2C_Walter_Scheel.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="6">
                 <FrageSubjekt>Helmut Schmidt</FrageSubjekt>
@@ -135,6 +145,8 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Bundeskanzler_Helmut_Schmidt.jpg/220px-Bundeskanzler_Helmut_Schmidt.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="7">
                 <FrageSubjekt>Helmut Kohl</FrageSubjekt>
@@ -157,6 +169,8 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Helmut_Kohl_%281996%29.jpg/220px-Helmut_Kohl_%281996%29.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="8">
                 <FrageSubjekt>Gerhard Schröder</FrageSubjekt>
@@ -179,10 +193,12 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Wahlkampffoto_Schr%C3%B6der_CL_2005_%28cropped%29.jpg/170px-Wahlkampffoto_Schr%C3%B6der_CL_2005_%28cropped%29.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="9">
                 <FrageSubjekt>Angela Merkel</FrageSubjekt>
-                <AntwortSubjekt>Von 1998 bis 2005</AntwortSubjekt>
+                <AntwortSubjekt>Von 2005 bis 2021</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
                 <SubjektPrefixAntwort></SubjektPrefixAntwort>
                 <ImagefileFrage>Angela Merkel.jpg</ImagefileFrage>
@@ -201,10 +217,12 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Angela_Merkel_2023.jpg/220px-Angela_Merkel_2023.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="10">
                 <FrageSubjekt>Olaf Scholz</FrageSubjekt>
-                <AntwortSubjekt>Von 2021 bis heute</AntwortSubjekt>
+                <AntwortSubjekt>Von 2021 bis 2025</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
                 <SubjektPrefixAntwort></SubjektPrefixAntwort>
                 <ImagefileFrage>Olaf Scholz.jpg</ImagefileFrage>
@@ -223,6 +241,32 @@
                 <ImageAntwortBildDescription></ImageAntwortBildDescription>
                 <ImageFrageUrl>https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Olaf_Scholz_2024.jpg/220px-Olaf_Scholz_2024.jpg</ImageFrageUrl>
                 <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Friedrich Merz</FrageSubjekt>
+                <AntwortSubjekt>Von 2025 bis jetzt.</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Friedrich Merz.jpg</ImagefileFrage>
+                <ImagefileAntwort></ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Friedrich_Merz</InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Sandro Halank, Wikimedia Commons[//commons.wikimedia.org/wiki/User:Sandro_Halank]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_by_Sandro_Halank–076_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
             </Übung>
         </MainÜbungsliste>
     </Übungen>

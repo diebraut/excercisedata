@@ -1,0 +1,1209 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Frage nach Lebenszeit der Malers. " hideAuthorByQuestion="false" name="beruehmte_bilder_100" sequentiell="false" umgekehrt="false">
+        <MainÜbungsliste>
+            <FrageText>Wann lebte  der Maler [FrageSubjekt]?</FrageText>
+            <FrageTextUmgekehrt></FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>Leonardo da Vinci</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1452 bis 1519</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Leonardo da Vinci (1452-1519).png</ImagefileFrage>
+                <ImagefileAntwort>Mona Lisa (1503).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Leonardo_da_Vinci</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Mona_Lisa</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>7,610,42,18,0,black,1|295,588,39,20,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Vincent van Gogh</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1853 bis 1890</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Vincent van Gogh (1853-1890).png</ImagefileFrage>
+                <ImagefileAntwort>Sternennacht (1889).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Vincent_van_Gogh</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Sternennacht</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Michelangelo</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1475 bis 1564</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Michelangelo (1475 - 1564).png</ImagefileFrage>
+                <ImagefileAntwort>Die Erschaffung Adams (1512).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Michelangelo</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Erschaffung_Adams</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>210,616,92,24,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Katsushika Hokusai</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1760 bis 1849</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Katsushika Hokusai (1760 - 1849).png</ImagefileFrage>
+                <ImagefileAntwort>Die große Welle von Kanagawa (1831).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Katsushika_Hokusai</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_große_Welle_vor_Kanagawa</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>190,563,69,27,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Johannes Vermeer</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1632 bis 1675</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Johannes Vermeer (1632-1675).png</ImagefileFrage>
+                <ImagefileAntwort>Mädchen mit Perlenohrring (1665).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jan_Vermeer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Das_Mädchen_mit_dem_Perlenohrring</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>235,563,111,31,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Pablo Picasso</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1881 bis 1973</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Pablo Picasso (1881-1973).png</ImagefileFrage>
+                <ImagefileAntwort>Guernica (1937).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Pablo_Picasso</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Guernica_(Gemälde)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>178,561,80,36,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Gustav Klimt</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1862 bis 1918</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gustav Klimt (1862 - 1918).png</ImagefileFrage>
+                <ImagefileAntwort>Der Kuss (1907–08).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Gustav_Klimt</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_Kuss_(Klimt)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>281,586,68,28,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Sandro Botticelli</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1445 bis 1510</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Sandro Botticelli (1445-1510).png</ImagefileFrage>
+                <ImagefileAntwort>Die Geburt der Venus (1486).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Sandro_Botticelli</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Geburt_der_Venus_(Botticelli)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Edvard Munch</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1863 bis 1944</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Edvard Munch (1863-1944).png</ImagefileFrage>
+                <ImagefileAntwort>Der Schrei (1893).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Edvard_Munch</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_Schrei</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>189,580,52,23,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Eugène Delacroix</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1798 bis 1863</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Eugène Delacroix (1798 - 1863).png</ImagefileFrage>
+                <ImagefileAntwort>Die Freiheit führt das Volk (1830).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Eugène_Delacroix</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Freiheit_führt_das_Volk</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>86,590,63,30,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Diego Velázquez</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1599 bis 1660</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Diego Velázquez (1599 - 1660).png</ImagefileFrage>
+                <ImagefileAntwort>Las Meninas (1656).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Diego_Velázquez</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Las_Meninas</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>220,567,48,22,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Théodore Géricault</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1791 bis 1824</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Théodore Géricault (1791 - 1824).png</ImagefileFrage>
+                <ImagefileAntwort>Das Floß der Medusa (1819).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Théodore_Géricault</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Das_Floß_der_Medusa</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>284,597,79,33,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>Jan van Eyck</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1390 bis 1441</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Jan van Eyck (1390 - 1441).png</ImagefileFrage>
+                <ImagefileAntwort>Arnolfini-Hochzeit (1434).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jan_van_Eyck</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Arnolfini-Hochzeit</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>297,561,75,30,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt>Hieronymus Bosch</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1450 bis 1516</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Hieronymus Bosch (1450 - 1516).png</ImagefileFrage>
+                <ImagefileAntwort>Der Garten der Lüste (ca. 1500).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Hieronymus_Bosch</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_Garten_der_Lüste_(Bosch)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt>Grant Wood</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1891 bis 1942</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Grant Wood (1891 - 1942).png</ImagefileFrage>
+                <ImagefileAntwort>Amerikanische Gotik (1930).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Grant_Wood</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/American_Gothic</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>231,571,149,29,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="16">
+                <FrageSubjekt>Raffael</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1483 bis 1520</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Raffael (1483 - 1520).png</ImagefileFrage>
+                <ImagefileAntwort>Die Schule von Athen (1511).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Raffael</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Schule_von_Athen</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>217,562,60,37,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="17">
+                <FrageSubjekt>Édouard Manet</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1832 bis 1883</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Édouard Manet (1832 - 1883).png</ImagefileFrage>
+                <ImagefileAntwort>Das Frühstück im Grünen (1863).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Édouard_Manet</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Das_Frühstück_im_Grünen_(Manet)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>44,611,66,37,0,black,1|169,576,148,36,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="18">
+                <FrageSubjekt>Rembrandt</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1606 bis 1669</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Rembrandt (1606-1669).png</ImagefileFrage>
+                <ImagefileAntwort>Die Anatomie des Dr. Tulp (1632).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Rembrandt_van_Rijn</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Anatomie_des_Dr._Tulp</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>173,569,70,24,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="19">
+                <FrageSubjekt>Frida Kahlo</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1907 bis 1954</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Frida Kahlo (1907-1954).png</ImagefileFrage>
+                <ImagefileAntwort>Selbstbildnis mit Dornenhalsband (1940).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Frida_Kahlo</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Self-Portrait_with_Thorn_Necklace_and_Hummingbird</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>16,601,62,27,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="20">
+                <FrageSubjekt>Paul Cézanne</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1839 bis 1906</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Paul Cézanne (1839 - 1906).png</ImagefileFrage>
+                <ImagefileAntwort>Die Kartenspieler (1890–1892).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Paul_Cézanne</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Kartenspieler</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>20,608,143,38,0,black,1|0,0,343,0,0,black,1|353,579,24,34,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="21">
+                <FrageSubjekt>Pierre-Auguste Renoir</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1841 bis 1919</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Pierre-Auguste Renoir (1841 - 1919).png</ImagefileFrage>
+                <ImagefileAntwort>Das Frühstück der Ruderer (1881).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Pierre-Auguste_Renoir</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Das_Frühstück_der_Ruderer</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>279,571,122,33,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="22">
+                <FrageSubjekt>Claude Monet</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1840 bis 1926</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Claude Monet (1840-1926).png</ImagefileFrage>
+                <ImagefileAntwort>Impression, Sonnenaufgang (1872).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Claude_Monet</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Impression,_Sonnenaufgang</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>100,589,187,30,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="23">
+                <FrageSubjekt>Caspar David Friedrich</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1774 bis 1840</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Caspar David Friedrich (1774-1840).png</ImagefileFrage>
+                <ImagefileAntwort>Der Wanderer über dem Nebelmeer (1818).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Caspar_David_Friedrich</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_Wanderer_über_dem_Nebelmeer</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>284,582,59,32,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="24">
+                <FrageSubjekt>Peter Paul Rubens</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1577 bis 1640</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Peter Paul Rubens (1577 - 1640).png</ImagefileFrage>
+                <ImagefileAntwort>Das Urteil des Paris (1636).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Peter_Paul_Rubens</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Peter_Paul_Rubens</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>205,546,100,23,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="25">
+                <FrageSubjekt>Giorgione</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1477 bis 1510</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Giorgione (1477 - 1510).png</ImagefileFrage>
+                <ImagefileAntwort>Schlafende Venus (1510).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Giorgione</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Schlummernde_Venus</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>274,549,119,36,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="26">
+                <FrageSubjekt>Caravaggio</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1571 bis 1610</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Caravaggio (1571 - 1610).png</ImagefileFrage>
+                <ImagefileAntwort>Die Madonna von Loreto (1604).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Michelangelo_Merisi_da_Caravaggio</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Madonna_di_Loreto_(Caravaggio)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>153,572,85,26,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="27">
+                <FrageSubjekt>Walentin Serow</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1865 bis 1911</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Walentin Serow (1865 - 1911).png</ImagefileFrage>
+                <ImagefileAntwort>Mädchen mit Pfirsichen (1887).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Walentin_Alexandrowitsch_Serow</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Walentin_Alexandrowitsch_Serow</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="28">
+                <FrageSubjekt>Dante Gabriel Rossetti</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1828 bis 1882</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Dante Gabriel Rossetti (1828 - 1882).png</ImagefileFrage>
+                <ImagefileAntwort>Die Kindheit der Maria (1849).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Dante_Gabriel_Rossetti</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Dante_Gabriel_Rossetti</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>222,576,74,31,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="29">
+                <FrageSubjekt>Jan Vermeer</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1632 bis 1675</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Jan Vermeer (1632 - 1675).png</ImagefileFrage>
+                <ImagefileAntwort>Die Musikstunde (1662–1665).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jan_Vermeer</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Musikstunde_(Vermeer)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>259,547,120,27,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="30">
+                <FrageSubjekt>Wassily Kandinsky</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1866 bis 1944</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Wassily Kandinsky (1866 - 1944).png</ImagefileFrage>
+                <ImagefileAntwort>Komposition VII (1913).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Wassily_Kandinsky</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Composition_VII</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>17,601,148,87,0,black,1|472,543,124,65,0,black,1|693,524,34,66,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="31">
+                <FrageSubjekt>Salvador Dalí</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1904 bis 1989</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Salvador Dalí (1904-1989).png</ImagefileFrage>
+                <ImagefileAntwort>Galatea der Sphären (1952).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Salvador_Dalí</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Galatea_of_the_Spheres</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>154,551,118,31,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="32">
+                <FrageSubjekt>Piet Mondrian</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1872 bis 1944</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Piet Mondrian (1872 - 1944).png</ImagefileFrage>
+                <ImagefileAntwort>Broadway Boogie Woogie (1942–1943).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Piet_Mondrian</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Victory_Boogie_Woogie</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>224,570,194,34,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="33">
+                <FrageSubjekt>George Grosz</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1893 bis 1959</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>George Grosz (1893 - 1959).png</ImagefileFrage>
+                <ImagefileAntwort>Der liebes Kranke (1916).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/George_Grosz</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/The_Love_Sick</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>217,538,85,41,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="34">
+                <FrageSubjekt>Jean-Auguste-Dominique Ingres</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1780 bis 1867</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Jean-Auguste-Dominique Ingres (1780 - 1867).png</ImagefileFrage>
+                <ImagefileAntwort>Die große Odaliske (1814).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Grande_Odalisque</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>203,538,54,29,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra>0.00,607.81,0,yellow,1.00</ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="35">
+                <FrageSubjekt>Jacques-Louis David</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1748 bis 1825</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Jacques-Louis David (1748 - 1825).png</ImagefileFrage>
+                <ImagefileAntwort>Der Tod des Sokrates (1783).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Jacques-Louis_David</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_Tod_des_Sokrates</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>182,540,54,31,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="36">
+                <FrageSubjekt>Franz Marc</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1880 bis 1916</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Franz Marc (1880 - 1916).png</ImagefileFrage>
+                <ImagefileAntwort>Rehe im Walde II (1914).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Franz_Marc</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Rehe_im_Walde_II</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>142,533,70,39,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="37">
+                <FrageSubjekt>Henri Matisse</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1869 bis 1954</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Henri Matisse (1869 - 1954).png</ImagefileFrage>
+                <ImagefileAntwort>Der Tanz (1909).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Henri_Matisse</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_Tanz_(Gemälde)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>160,896,72,33,0,black,1|440,855,89,45,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="38">
+                <FrageSubjekt>Lyonel Feininger</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1871 bis 1956</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Lyonel Feininger (1871 - 1956).png</ImagefileFrage>
+                <ImagefileAntwort>Gasometer Schöneberg (1912).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Lyonel_Feininger</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Lyonel_Feininger</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>184,578,73,37,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="39">
+                <FrageSubjekt>Yves Tanguy</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1900 bis 1955</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Yves Tanguy (1900 - 1955).png</ImagefileFrage>
+                <ImagefileAntwort>Indefinite Divisibility (1942).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Yves_Tanguy</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Yves_Tanguy</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>126,583,124,23,0,black,1|43,627,286,45,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="40">
+                <FrageSubjekt>Giacomo Balla</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1871 bis 1958</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Giacomo Balla (1871 - 1958).png</ImagefileFrage>
+                <ImagefileAntwort>Dynamismus eines Hundes an der Leine (1912).png</ImagefileAntwort>
+                <InfoURLFrage>https://en.wikipedia.org/wiki/Giacomo_Balla</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>3,632,274,44,0,black,1|102,585,105,22,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="41">
+                <FrageSubjekt>Kasimir Malewitsch</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1879 bis 1935</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Kasimir Malewitsch (1879 - 1935).png</ImagefileFrage>
+                <ImagefileAntwort>Das schwarze Quadrat (1915).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Kasimir_Sewerinowitsch_Malewitsch</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Das_Schwarze_Quadrat</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>216,540,64,32,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="42">
+                <FrageSubjekt>Pieter Bruegel der Ältere</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1525 bis 1569</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Pieter Bruegel der Ältere (1525 - 1569).png</ImagefileFrage>
+                <ImagefileAntwort>Der Turmbau zu Babel (1563).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Pieter_Bruegel_der_Ältere</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Turmbau_zu_Babel_(Bruegel)</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>148,598,115,32,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="43">
+                <FrageSubjekt>Carl Spitzweg</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1808 bis 1885</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Carl Spitzweg (1808-1885).png</ImagefileFrage>
+                <ImagefileAntwort>Der arme Poet (1839).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Carl_Spitzweg</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Der_arme_Poet</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>250,562,113,33,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="44">
+                <FrageSubjekt>Georges Seurat</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1859 bis 1891</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Georges Seurat (1859-1891).png</ImagefileFrage>
+                <ImagefileAntwort>Ein Sonntagnachmittag auf der Insel La Grande Jatte (1884-1886).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Georges_Seurat</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Ein_Sonntagnachmittag_auf_der_Insel_La_Grande_Jatte</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>40,576,181,29,0,black,1|262,544,52,36,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="45">
+                <FrageSubjekt>Francisco de Goya</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1746 bis 1828</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Francisco de Goya (1746-1828).png</ImagefileFrage>
+                <ImagefileAntwort>Der 3. Mai 1808 (1814).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Francisco_de_Goya</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Die_Erschießung_der_Aufständischen</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>198,541,94,36,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="46">
+                <FrageSubjekt>Tizian</FrageSubjekt>
+                <AntwortSubjekt>lebte von1488/1490 bis1576</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Tizian (1488_1490-1576).png</ImagefileFrage>
+                <ImagefileAntwort>Venus von Urbino (1538).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Tizian</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Venus_von_Urbino</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>149,535,85,32,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="47">
+                <FrageSubjekt>Gustave Courbet</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1819 bis 1877</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gustave Courbet (1819-1877).png</ImagefileFrage>
+                <ImagefileAntwort>Ein Begräbnis in Ornans (1849-1850).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Gustave_Courbet</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Ein_Begräbnis_in_Ornans</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="48">
+                <FrageSubjekt>Gustave Caillebotte</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1848 bis 1894</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gustave Caillebotte (1848-1894).png</ImagefileFrage>
+                <ImagefileAntwort>Straße in Paris, Regenwetter (1877).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Gustave_Caillebotte</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Straße_in_Paris_an_einem_regnerischen_Tag</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>238,537,124,39,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="49">
+                <FrageSubjekt>James McNeill Whistler</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1834 bis 1903</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>James McNeill Whistler (1834-1903).png</ImagefileFrage>
+                <ImagefileAntwort>Arrangement in Grau und Schwarz Nr. 1 (1872).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/James_McNeill_Whistler</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Arrangement_in_Grau_und_Schwarz%3A_Porträt_der_Mutter_des_Künstlers</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="50">
+                <FrageSubjekt>Andrew Wyeth</FrageSubjekt>
+                <AntwortSubjekt>lebte von 1917 bis 2009</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Andrew Wyeth (1917-2009).png</ImagefileFrage>
+                <ImagefileAntwort>Christina’s World (1948).png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Andrew_Wyeth</InfoURLFrage>
+                <InfoURLAntwort>https://en.wikipedia.org/wiki/Christina%27s_World</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor></ImageAntwortAuthor>
+                <ImageAntwortLizenz></ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>109,586,104,44,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

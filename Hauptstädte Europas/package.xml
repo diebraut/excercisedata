@@ -1,0 +1,1114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Frage nach Name der Hauptstadt." hideAuthorByQuestion="false" name="Haupstädte Europa" sequentiell="true" umgekehrt="true">
+        <MainÜbungsliste>
+            <FrageText>Wie heißt die Hauptstadt von [FrageSubjekt]</FrageText>
+            <FrageTextUmgekehrt>In welchem Land ist die Hauptstadt [FrageSubjekt]</FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt>Albanien</FrageSubjekt>
+                <AntwortSubjekt>Tirana</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Albanien.png</ImagefileFrage>
+                <ImagefileAntwort>Tirana.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Albanien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Tirana</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Albania_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Albania_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt>Andorra</FrageSubjekt>
+                <AntwortSubjekt>Andorra la Vella</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Andorra.png</ImagefileFrage>
+                <ImagefileAntwort>Andorra la Vella.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Andorra</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Andorra_la_Vella</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Andorra_in_Europe_(zoomed).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Andorra_la_Vella_in_Andorra.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt>Belgien</FrageSubjekt>
+                <AntwortSubjekt>Brüssel</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Belgien.png</ImagefileFrage>
+                <ImagefileAntwort>Brüssel.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Belgien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Brüssel</InfoURLAntwort>
+                <ImageFrageAuthor></ImageFrageAuthor>
+                <ImageFrageLizenz></ImageFrageLizenz>
+                <ImageAntwortAuthor>User:The Emirr[//commons.wikimedia.org/wiki/User:The_Emirr]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:TE-Collage_Brussels.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt>Bosnien und Herzegowina</FrageSubjekt>
+                <AntwortSubjekt>Sarajevo</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Bosnien und Herzegowina.png</ImagefileFrage>
+                <ImagefileAntwort>Sarajevo.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Bosnien_und_Herzegowina</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Sarajevo</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt>Bulgarien</FrageSubjekt>
+                <AntwortSubjekt>Sofia</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Bulgarien.png</ImagefileFrage>
+                <ImagefileAntwort>Sofia.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Bulgarien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Sofia</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>User:5ko[//commons.wikimedia.org/wiki/User:5ko]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[http://creativecommons.org/licenses/by-sa/3.0/]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bulgaria_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Sofiya_location_in_Bulgaria.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt>Dänemark</FrageSubjekt>
+                <AntwortSubjekt>Kopenhagen</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Dänemark.png</ImagefileFrage>
+                <ImagefileAntwort>Kopenhagen.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Dänemark</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Kopenhagen</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Denmark_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Denmark_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt>Deutschland</FrageSubjekt>
+                <AntwortSubjekt>Berlin</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Deutschland.png</ImagefileFrage>
+                <ImagefileAntwort>Berlin.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Deutschland</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Berlin</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Jwnabd[https://de.wikipedia.org/wiki/Benutzer:Jwnabd]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Germany_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Flag_of_Berlin.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt>Estland</FrageSubjekt>
+                <AntwortSubjekt>Tallinn</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Estland.png</ImagefileFrage>
+                <ImagefileAntwort>Tallinn.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Estland</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Tallinn</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Estonia_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Eesti_Tallinna_linn_2017.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt>Finnland</FrageSubjekt>
+                <AntwortSubjekt>Helsinki</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Finnland.png</ImagefileFrage>
+                <ImagefileAntwort>Helsinki.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Finnland</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Helsinki</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Care[//commons.wikimedia.org/wiki/User:Care]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Finland_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Helsinki.sijainti.suomi.2009.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt>Frankreich</FrageSubjekt>
+                <AntwortSubjekt>Paris</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Frankreich.png</ImagefileFrage>
+                <ImagefileAntwort>Paris.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Frankreich</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Paris</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:France_in_the_European_Union_on_the_globe_(Europe_centered).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:France_adm-2_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt>Griechenland</FrageSubjekt>
+                <AntwortSubjekt>Athen</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Griechenland.png</ImagefileFrage>
+                <ImagefileAntwort>Athen.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Griechenland</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Athen</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Lencer[//commons.wikimedia.org/wiki/User:Lencer]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Greece_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Greece_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt>Irland</FrageSubjekt>
+                <AntwortSubjekt>Dublin</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Irland.png</ImagefileFrage>
+                <ImagefileAntwort>Dublin.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Irland</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Dublin</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Ireland_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Ireland_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt>Island</FrageSubjekt>
+                <AntwortSubjekt>Reykjavík</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Island.png</ImagefileFrage>
+                <ImagefileAntwort>Reykjavík.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Island</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Reykjavík</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Bjarki S[//commons.wikimedia.org/wiki/User:Bjarki_S]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Iceland_on_the_globe_(Greenland_centered).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Reykjavíkurborg_Loc.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt>Italien</FrageSubjekt>
+                <AntwortSubjekt>Rom</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Italien.png</ImagefileFrage>
+                <ImagefileAntwort>Rom.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Italien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Rom</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Italy_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Italy_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt>Kosovo</FrageSubjekt>
+                <AntwortSubjekt>Pristina</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Kosovo.png</ImagefileFrage>
+                <ImagefileAntwort>Pristina.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Kosovo</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Pristina</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Kosovo_in_Europe_(de-facto).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Kosovo_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="16">
+                <FrageSubjekt>Kroatien</FrageSubjekt>
+                <AntwortSubjekt>Zagreb</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Kroatien.png</ImagefileFrage>
+                <ImagefileAntwort>Zagreb.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Kroatien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Zagreb</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Minestrone[//commons.wikimedia.org/wiki/User:Minestrone]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Croatia_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Croatia_location_map,_City_of_Zagreb_county.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="17">
+                <FrageSubjekt>Lettland</FrageSubjekt>
+                <AntwortSubjekt>Riga</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Lettland.png</ImagefileFrage>
+                <ImagefileAntwort>Riga.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Lettland</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Riga</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Latvia_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Latvia_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="18">
+                <FrageSubjekt>Liechtenstein</FrageSubjekt>
+                <AntwortSubjekt>Vaduz</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Liechtenstein.png</ImagefileFrage>
+                <ImagefileAntwort>Vaduz.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Liechtenstein</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vaduz</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Tschubby[https://de.wikipedia.org/wiki/Benutzer:Tschubby]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[http://creativecommons.org/licenses/by-sa/3.0/]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Liechtenstein_in_Europe_(zoomed).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Karte_Gemeinde_Vaduz_2007.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="19">
+                <FrageSubjekt>Litauen</FrageSubjekt>
+                <AntwortSubjekt>Vilnius</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Litauen.png</ImagefileFrage>
+                <ImagefileAntwort>Vilnius.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Litauen</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vilnius</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Lithuania_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Lithuania_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="20">
+                <FrageSubjekt>Luxemburg</FrageSubjekt>
+                <AntwortSubjekt>Luxemburg</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Luxemburg.png</ImagefileFrage>
+                <ImagefileAntwort>Luxemburg.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Luxemburg_(Stadt)</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Luxemburg_(Stadt)</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Streppel[https://nl.wikipedia.org/wiki/Gebruiker:Streppel]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[http://creativecommons.org/licenses/by-sa/3.0/]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Luxembourg_in_European_Union_(special_marker).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Luxemburg.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="21">
+                <FrageSubjekt>Malta</FrageSubjekt>
+                <AntwortSubjekt>Valletta</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Malta.png</ImagefileFrage>
+                <ImagefileAntwort>Valletta.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Malta</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Valletta</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Malta_in_European_Union_(-rivers_-mini_map).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Valletta_in_Malta.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="22">
+                <FrageSubjekt>Moldau</FrageSubjekt>
+                <AntwortSubjekt>Chișinău</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Moldau.png</ImagefileFrage>
+                <ImagefileAntwort>Chișinău.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Republik_Moldau</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Chișinău</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Moldova_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://de.wikipedia.org/wiki/Chi%C8%99in%C4%83u#/media/Datei:Chisinau_in_Moldova_(city_+_district_hatched).svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="23">
+                <FrageSubjekt>Monaco</FrageSubjekt>
+                <AntwortSubjekt>Monaco</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Monaco.png</ImagefileFrage>
+                <ImagefileAntwort>Monaco.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Monaco</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Monaco</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Monaco_in_Europe_(zoomed).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Monaco_in_Europe_(zoomed).svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="24">
+                <FrageSubjekt>Montenegro</FrageSubjekt>
+                <AntwortSubjekt>Podgorica</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Montenegro.png</ImagefileFrage>
+                <ImagefileAntwort>Podgorica.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Montenegro</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Podgorica</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Montenegro_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Montenegro_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="25">
+                <FrageSubjekt>Niederlande</FrageSubjekt>
+                <AntwortSubjekt>Amsterdam</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Niederlande.png</ImagefileFrage>
+                <ImagefileAntwort>Amsterdam.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Niederlande</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Amsterdam</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Ssolbergj[//commons.wikimedia.org/wiki/User:Ssolbergj]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Netherlands_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Amsterdam_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="26">
+                <FrageSubjekt>Nordmazedonien</FrageSubjekt>
+                <AntwortSubjekt>Skopje</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Nordmazedonien.png</ImagefileFrage>
+                <ImagefileAntwort>Skopje.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Nordmazedonien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Skopje</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Драган Сандић[https://web.archive.org/web/20161028062034/http://www.panoramio.com/user/7419423?with_photo_id=109425778]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Macedonia_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Душанов_мост_-_panoramio.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="27">
+                <FrageSubjekt>Norwegen</FrageSubjekt>
+                <AntwortSubjekt>Oslo</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Norwegen.png</ImagefileFrage>
+                <ImagefileAntwort>Oslo.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Norwegen</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Oslo</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Norway_on_the_globe_(Europe_centered).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Norway_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="28">
+                <FrageSubjekt>Österreich</FrageSubjekt>
+                <AntwortSubjekt>Wien</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Österreich.png</ImagefileFrage>
+                <ImagefileAntwort>Wien.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Österreich</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Wien</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Austria_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://de.wikipedia.org/wiki/Datei:Wien_in_Austria.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="29">
+                <FrageSubjekt>Polen</FrageSubjekt>
+                <AntwortSubjekt>Warschau</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Polen.png</ImagefileFrage>
+                <ImagefileAntwort>Warschau.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Polen</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Warschau</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Poland_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Poland_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="30">
+                <FrageSubjekt>Portugal</FrageSubjekt>
+                <AntwortSubjekt>Lissabon</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Portugal.png</ImagefileFrage>
+                <ImagefileAntwort>Lissabon.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Portugal</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Lissabon</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Portugal_in_European_Union_(extended)_(special_marker).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Portugal_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="31">
+                <FrageSubjekt>Rumänien</FrageSubjekt>
+                <AntwortSubjekt>Bukarest</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Rumänien.png</ImagefileFrage>
+                <ImagefileAntwort>Bukarest.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Rumänien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Bukarest</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Romania_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Romania_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="32">
+                <FrageSubjekt>San Marino</FrageSubjekt>
+                <AntwortSubjekt>San Marino</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>San Marino.png</ImagefileFrage>
+                <ImagefileAntwort>San Marino.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Stadt_San_Marino</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Stadt_San_Marino</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>FerdinandDistrict[//commons.wikimedia.org/w/index.php?title=User:FerdinandDistrict&amp;amp;action=edit&amp;amp;redlink=1]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:San_Marino_in_Europe_(zoomed).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_city_of_San_Marino.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="33">
+                <FrageSubjekt>Schweden</FrageSubjekt>
+                <AntwortSubjekt>Stockholm</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Schweden.png</ImagefileFrage>
+                <ImagefileAntwort>Stockholm.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Schweden</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Stockholm</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Erik Frohne[//commons.wikimedia.org/wiki/User:Erik_Frohne]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY 3.0[https://creativecommons.org/licenses/by/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Sweden_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Sweden_Stockholm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="34">
+                <FrageSubjekt>Schweiz</FrageSubjekt>
+                <AntwortSubjekt>Bern</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Schweiz.png</ImagefileFrage>
+                <ImagefileAntwort>Bern.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Schweiz</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Bern</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>de:Benutzer:Reaast[https://de.wikipedia.org/wiki/Benutzer:Reaast]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Switzerland_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bern_luftaufnahme.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="35">
+                <FrageSubjekt>Serbien</FrageSubjekt>
+                <AntwortSubjekt>Belgrad</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Serbien.png</ImagefileFrage>
+                <ImagefileAntwort>Belgrad.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Serbien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Belgrad</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Zeks127[//commons.wikimedia.org/wiki/User:Zeks127]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Serbia_in_Europe_(claimed_hatched).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Beograd_collage.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="36">
+                <FrageSubjekt>Slowakei</FrageSubjekt>
+                <AntwortSubjekt>Bratislava</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Slowakei.png</ImagefileFrage>
+                <ImagefileAntwort>Bratislava.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Slowakei</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Bratislava</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Martin Pröhl[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Slovakia_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Slovakia_kraj_bratislava.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="37">
+                <FrageSubjekt>Slowenien</FrageSubjekt>
+                <AntwortSubjekt>Ljubljana</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Slowenien.png</ImagefileFrage>
+                <ImagefileAntwort>Ljubljana.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Slowenien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Ljubljana</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[http://creativecommons.org/licenses/by-sa/3.0/]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Slovenia_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Karte_Ljubljana_si.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="38">
+                <FrageSubjekt>Spanien</FrageSubjekt>
+                <AntwortSubjekt>Madrid</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Spanien.png</ImagefileFrage>
+                <ImagefileAntwort>Madrid.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Spanien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Madrid</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>see above[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Spain_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:CollageMadrid.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="39">
+                <FrageSubjekt>Tschechien</FrageSubjekt>
+                <AntwortSubjekt>Prag</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Tschechien.png</ImagefileFrage>
+                <ImagefileAntwort>Prag.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Tschechien</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Prag</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Czech_Republic_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Czech_Republic_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="40">
+                <FrageSubjekt>Türkei</FrageSubjekt>
+                <AntwortSubjekt>Ankara</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Türkei.png</ImagefileFrage>
+                <ImagefileAntwort>Ankara.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Türkei</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Ankara</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Danloud[//commons.wikimedia.org/wiki/User:Danloud]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Turkey_in_Europe_(-rivers_-mini_map).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Ankara_Montage_2020.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="41">
+                <FrageSubjekt>Ukraine</FrageSubjekt>
+                <AntwortSubjekt>Kiew</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ukraine.png</ImagefileFrage>
+                <ImagefileAntwort>Kiew.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ukraine</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Kiew</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;div class="fn value">
+OpenStreetMap contributors&lt;/div>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 2.0[https://creativecommons.org/licenses/by-sa/2.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Ukraine_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Location_Map_Kyiv.png</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="42">
+                <FrageSubjekt>Ungarn</FrageSubjekt>
+                <AntwortSubjekt>Budapest</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ungarn.png</ImagefileFrage>
+                <ImagefileAntwort>Budapest.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Ungarn</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Budapest</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Hungary_in_European_Union.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Hungary_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="43">
+                <FrageSubjekt>Vatikanstadt</FrageSubjekt>
+                <AntwortSubjekt>Vatikanstadt</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Vatikanstadt.png</ImagefileFrage>
+                <ImagefileAntwort>Vatikanstadt.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Vatikanstadt</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Vatikanstadt</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Vatican_City_in_Europe_(zoomed).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Vatican_City_in_Europe_(zoomed).svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="44">
+                <FrageSubjekt>Vereinigtes Königreich</FrageSubjekt>
+                <AntwortSubjekt>London</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Vereinigtes Königreich.png</ImagefileFrage>
+                <ImagefileAntwort>London.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Vereinigtes_Königreich</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/London</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>File:British Isles all.svg[//commons.wikimedia.org/wiki/File:British_Isles_all.svg]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 4.0[https://creativecommons.org/licenses/by-sa/4.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:United_Kingdom_on_the_globe_(Europe_centered).svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Location_of_London_in_England_and_the_United_Kingdom.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="45">
+                <FrageSubjekt>Weißrussland</FrageSubjekt>
+                <AntwortSubjekt>Minsk</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Weißrussland.png</ImagefileFrage>
+                <ImagefileAntwort>Minsk.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Belarus</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Minsk</InfoURLAntwort>
+                <ImageFrageAuthor>TUBS[//commons.wikimedia.org/wiki/User:TUBS]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Belarus_in_Europe.svg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Belarus_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="46">
+                <FrageSubjekt>Zypern</FrageSubjekt>
+                <AntwortSubjekt>Nikosia</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Zypern.png</ImagefileFrage>
+                <ImagefileAntwort>Nikosia.png</ImagefileAntwort>
+                <InfoURLFrage>https://de.wikipedia.org/wiki/Zypern</InfoURLFrage>
+                <InfoURLAntwort>https://de.wikipedia.org/wiki/Nikosia</InfoURLAntwort>
+                <ImageFrageAuthor>Alexrk2[//commons.wikimedia.org/wiki/User:Alexrk2]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY-SA 3.0[https://creativecommons.org/licenses/by-sa/3.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>NordNordWest[//commons.wikimedia.org/wiki/User:NordNordWest]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY-SA 3.0 de[https://creativecommons.org/licenses/by-sa/3.0/de/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra></ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Europe_relief_laea_location_map.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Cyprus_adm_location_map.svg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>

@@ -1,0 +1,1137 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Daten>
+    <Übungen frageType="Am Aussehen erkennen" hideAuthorByQuestion="false" name="Präsidenten USA" sequentiell="false" umgekehrt="false">
+        <MainÜbungsliste>
+            <FrageText>Welcher US-Präsident ist dargestellt?</FrageText>
+            <FrageTextUmgekehrt></FrageTextUmgekehrt>
+            <Übung nummer="1">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>George Washington (von 1789 bis 1797)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>George Washington.png</ImagefileFrage>
+                <ImagefileAntwort>George Washington.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gilbert_Stuart" class="extiw" title="w:en:Gilbert Stuart">&lt;span title="American painter (1755–1828)">Gilbert Stuart&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gilbert_Stuart" class="extiw" title="w:en:Gilbert Stuart">&lt;span title="American painter (1755–1828)">Gilbert Stuart&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>3,549,443,134,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="2">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>John Adams (von 1797 bis 1801)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>John Adams.png</ImagefileFrage>
+                <ImagefileAntwort>John Adams.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gilbert_Stuart" class="extiw" title="w:en:Gilbert Stuart">&lt;span title="American painter (1755–1828)">Gilbert Stuart&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Gilbert_Stuart" class="extiw" title="w:en:Gilbert Stuart">&lt;span title="American painter (1755–1828)">Gilbert Stuart&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,541,445,125,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:John_Adams_Portrait.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:John_Adams_Portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="3">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Thomas Jefferson (von 1801 bis 1809)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Thomas Jefferson.png</ImagefileFrage>
+                <ImagefileAntwort>Thomas Jefferson.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt_Peale" class="extiw" title="w:en:Rembrandt Peale">&lt;span title="American painter (1778-1860)">Rembrandt Peale&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Rembrandt_Peale" class="extiw" title="w:en:Rembrandt Peale">&lt;span title="American painter (1778-1860)">Rembrandt Peale&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,538,447,182,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_by_Rembrandt_Peale,_1800.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_by_Rembrandt_Peale,_1800.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="4">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>James Madison (von 1809 bis 1817)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>James Madison.png</ImagefileFrage>
+                <ImagefileAntwort>James Madison.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:John_Vanderlyn" class="extiw" title="w:en:John Vanderlyn">&lt;span title="American artist (1775 -1852)">John Vanderlyn&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:John_Vanderlyn" class="extiw" title="w:en:John Vanderlyn">&lt;span title="American artist (1775 -1852)">John Vanderlyn&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,544,444,192,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:James_Madison.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:James_Madison.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="5">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>James Monroe (von 1817 bis 1825)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>James Monroe.png</ImagefileFrage>
+                <ImagefileAntwort>James Monroe.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:John_Vanderlyn" class="extiw" title="w:en:John Vanderlyn">&lt;span title="American artist (1775 -1852)">John Vanderlyn&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:John_Vanderlyn" class="extiw" title="w:en:John Vanderlyn">&lt;span title="American artist (1775 -1852)">John Vanderlyn&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-2,524,449,136,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_James_Monroe_-_Google_Art_Project.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:John_Vanderlyn_-_James_Monroe_-_Google_Art_Project.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="6">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>John Quincy Adams (von 1825 bis 1829)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>John Quincy Adams.png</ImagefileFrage>
+                <ImagefileAntwort>John Quincy Adams.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Unknown photographer[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown photographer[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,586,444,159,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription></ImageFrageBildDescription>
+                <ImageAntwortBildDescription></ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="7">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Andrew Jackson (von 1829 bis 1837)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Andrew Jackson.png</ImagefileFrage>
+                <ImagefileAntwort>Andrew Jackson.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-4,563,451,106,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Andrew_Jackson_Daguerrotype-crop.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Andrew_Jackson_Daguerrotype-crop.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="8">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Martin Van Buren (von 1837 bis 1841)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Martin Van Buren.png</ImagefileFrage>
+                <ImagefileAntwort>Martin Van Buren.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Henry_Inman_(painter)" class="extiw" title="w:en:Henry Inman (painter)">&lt;span title="American painter (1801–1846)">Henry Inman&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Henry_Inman_(painter)" class="extiw" title="w:en:Henry Inman (painter)">&lt;span title="American painter (1801–1846)">Henry Inman&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-2,540,450,143,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Martin_Van_Buren_MET_ap93.19.2.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Martin_Van_Buren_MET_ap93.19.2.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="9">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>William Henry Harrison (von 1841 bis 1841)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>William Henry Harrison.png</ImagefileFrage>
+                <ImagefileAntwort>William Henry Harrison.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Albert_Gallatin_Hoit" class="extiw" title="w:en:Albert Gallatin Hoit">&lt;span title="American artist (1809-1856)">Albert Gallatin Hoit&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Albert_Gallatin_Hoit" class="extiw" title="w:en:Albert Gallatin Hoit">&lt;span title="American artist (1809-1856)">Albert Gallatin Hoit&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>2,535,450,243,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:William_Henry_Harrison.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:William_Henry_Harrison.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="10">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>John Tyler (von 1841 bis 1845)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>John Tyler.png</ImagefileFrage>
+                <ImagefileAntwort>John Tyler.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:George_Peter_Alexander_Healy" class="extiw" title="w:en:George Peter Alexander Healy">&lt;span title="American painter (1813–1894)">George Peter Alexander Healy&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:George_Peter_Alexander_Healy" class="extiw" title="w:en:George Peter Alexander Healy">&lt;span title="American painter (1813–1894)">George Peter Alexander Healy&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,630,449,158,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Johntyler.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Johntyler.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="11">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>James K. Polk (von 1845 bis 1849)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>James K. Polk.png</ImagefileFrage>
+                <ImagefileAntwort>James K. Polk.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>3,603,441,150,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Polkpolk.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Polkpolk.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="12">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Zachary Taylor (von 1849 bis 1850)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Zachary Taylor.png</ImagefileFrage>
+                <ImagefileAntwort>Zachary Taylor.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Zachary_Taylor_half_plate_daguerreotype_c1843-45.png[//commons.wikimedia.org/wiki/File:Zachary_Taylor_half_plate_daguerreotype_c1843-45.png]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Zachary_Taylor_half_plate_daguerreotype_c1843-45.png[//commons.wikimedia.org/wiki/File:Zachary_Taylor_half_plate_daguerreotype_c1843-45.png]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,593,452,115,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Zachary_Taylor_restored_and_cropped.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Zachary_Taylor_restored_and_cropped.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="13">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Millard Fillmore (von 1850 bis 1853)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Millard Fillmore.png</ImagefileFrage>
+                <ImagefileAntwort>Millard Fillmore.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Unknown photographer[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown photographer[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-2,571,450,148,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Fillmore.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Fillmore.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="14">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Franklin Pierce (von 1853 bis 1857)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Franklin Pierce.png</ImagefileFrage>
+                <ImagefileAntwort>Franklin Pierce.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-2,615,449,147,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Franklin_Pierce.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Franklin_Pierce.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="15">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>James Buchanan (von 1857 bis 1861)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>James Buchanan.png</ImagefileFrage>
+                <ImagefileAntwort>James Buchanan.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>From Brady daguerreotype (Mathew Brady) (1822-1896)[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>From Brady daguerreotype (Mathew Brady) (1822-1896)[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,560,454,134,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:James_Buchanan.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:James_Buchanan.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="16">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Abraham Lincoln (von 1861 bis 1865)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Abraham Lincoln.png</ImagefileFrage>
+                <ImagefileAntwort>Abraham Lincoln.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)" class="extiw" title="w:en:Alexander Gardner (photographer)">&lt;span title="Scottish photographer (1821–1882)">Alexander Gardner&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Alexander_Gardner_(photographer)" class="extiw" title="w:en:Alexander Gardner (photographer)">&lt;span title="Scottish photographer (1821–1882)">Alexander Gardner&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>3,586,461,147,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="17">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Andrew Johnson (von 1865 bis 1869)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Andrew Johnson.png</ImagefileFrage>
+                <ImagefileAntwort>Andrew Johnson.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Mmxx[//commons.wikimedia.org/wiki/User:Mmxx]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Mmxx[//commons.wikimedia.org/wiki/User:Mmxx]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>3,605,446,117,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:President_Andrew_Johnson.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:President_Andrew_Johnson.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="18">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Ulysses S. Grant (von 1869 bis 1877)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ulysses S. Grant.png</ImagefileFrage>
+                <ImagefileAntwort>Ulysses S. Grant.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Brady-Handy Photograph Collection, Library of Congress[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Brady-Handy Photograph Collection, Library of Congress[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,608,453,159,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="19">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Rutherford B. Hayes (von 1877 bis 1881)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Rutherford B. Hayes.png</ImagefileFrage>
+                <ImagefileAntwort>Rutherford B. Hayes.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Mathew_Brady" class="extiw" title="w:en:Mathew Brady">&lt;span title="American photographer (c. 1823 – 1896)">Mathew Benjamin Brady&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,547,446,126,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="20">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>James A. Garfield (von 1881 bis 1881)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>James A. Garfield.png</ImagefileFrage>
+                <ImagefileAntwort>James A. Garfield.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Unknown; part of Brady-Handy Photograph Collection.[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown; part of Brady-Handy Photograph Collection.[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>12,751,562,146,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:James_Abram_Garfield,_photo_portrait_seated.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:James_Abram_Garfield,_photo_portrait_seated.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="21">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Chester A. Arthur (von 1881 bis 1885)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Chester A. Arthur.png</ImagefileFrage>
+                <ImagefileAntwort>Chester A. Arthur.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Charles_Milton_Bell" class="extiw" title="w:en:Charles Milton Bell">&lt;span title="American photographer (1848–1893)">Charles Milton Bell&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Charles_Milton_Bell" class="extiw" title="w:en:Charles Milton Bell">&lt;span title="American photographer (1848–1893)">Charles Milton Bell&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,525,448,124,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Chester_Alan_Arthur.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Chester_Alan_Arthur.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="22">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Grover Cleveland (von 1885 bis 1889)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Grover Cleveland.png</ImagefileFrage>
+                <ImagefileAntwort>Grover Cleveland.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Napol%C3%A9on_Sarony" class="extiw" title="w:en:Napoléon Sarony">&lt;span title="American artist (1821-1896)">Napoleon Sarony&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Napol%C3%A9on_Sarony" class="extiw" title="w:en:Napoléon Sarony">&lt;span title="American artist (1821-1896)">Napoleon Sarony&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-2,574,453,152,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="23">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Benjamin Harrison (von 1889 bis 1893)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Benjamin Harrison.png</ImagefileFrage>
+                <ImagefileAntwort>Benjamin Harrison.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>[1][https://www.askart.com/askart/k/joseph_gray_kitchell/joseph_gray_kitchell.aspx]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>[1][https://www.askart.com/askart/k/joseph_gray_kitchell/joseph_gray_kitchell.aspx]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,657,453,124,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:President_Benjamin_Harrison_1897.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:President_Benjamin_Harrison_1897.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="24">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Grover Cleveland (von 1893 bis 1897)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Grover Cleveland.png</ImagefileFrage>
+                <ImagefileAntwort>Grover Cleveland.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Napol%C3%A9on_Sarony" class="extiw" title="w:en:Napoléon Sarony">&lt;span title="American artist (1821-1896)">Napoleon Sarony&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Napol%C3%A9on_Sarony" class="extiw" title="w:en:Napoléon Sarony">&lt;span title="American artist (1821-1896)">Napoleon Sarony&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-3,574,449,158,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="25">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>William McKinley (von 1897 bis 1901)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>William McKinley.png</ImagefileFrage>
+                <ImagefileAntwort>William McKinley.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Unknown author&lt;span style="display: none;">Unknown author&lt;/span>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Unknown author&lt;span style="display: none;">Unknown author&lt;/span>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,557,449,159,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Mckinley.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Mckinley.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="26">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Theodore Roosevelt (von 1901 bis 1909)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Theodore Roosevelt.png</ImagefileFrage>
+                <ImagefileAntwort>Theodore Roosevelt.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Adam Cuerden[https://en.wikipedia.org/wiki/User:Adam_Cuerden]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Adam Cuerden[https://en.wikipedia.org/wiki/User:Adam_Cuerden]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,538,445,164,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="27">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>William Howard Taft (von 1909 bis 1913)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>William Howard Taft.png</ImagefileFrage>
+                <ImagefileAntwort>William Howard Taft.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>George Grantham Bain; copyright: Moffett Studio[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>George Grantham Bain; copyright: Moffett Studio[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,637,443,133,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:William_Howard_Taft,_Bain_bw_photo_portrait,_1908.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:William_Howard_Taft,_Bain_bw_photo_portrait,_1908.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="28">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Woodrow Wilson (von 1913 bis 1921)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Woodrow Wilson.png</ImagefileFrage>
+                <ImagefileAntwort>Woodrow Wilson.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Harris &amp;amp; Ewing[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Harris &amp;amp; Ewing[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,682,442,165,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Thomas_Woodrow_Wilson,_Harris_&amp;_Ewing_bw_photo_portrait,_1919.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Thomas_Woodrow_Wilson,_Harris_&amp;_Ewing_bw_photo_portrait,_1919.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="29">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Warren G. Harding(von 1921 bis 1923)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Warren G. Harding.png</ImagefileFrage>
+                <ImagefileAntwort>Warren G. Harding.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Copyright by Moffett, Chicago.  J241772 U.S. Copyright Office.[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Copyright by Moffett, Chicago.  J241772 U.S. Copyright Office.[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,596,447,130,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Warren_G_Harding_portrait_as_senator_June_1920.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Warren_G_Harding_portrait_as_senator_June_1920.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="30">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Calvin Coolidge (von 1923 bis 1929)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Calvin Coolidge.png</ImagefileFrage>
+                <ImagefileAntwort>Calvin Coolidge.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Doris Ulmann[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Doris Ulmann[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC0[http://creativecommons.org/publicdomain/zero/1.0/deed.en]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,597,447,193,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Calvin_Coolidge_by_Doris_Ulmann,_c._1924,_platinum_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_85_90Coolidge-000001_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Calvin_Coolidge_by_Doris_Ulmann,_c._1924,_platinum_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_85_90Coolidge-000001_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="31">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Herbert Hoover (von 1929 bis 1933)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Herbert Hoover.png</ImagefileFrage>
+                <ImagefileAntwort>Herbert Hoover.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Underwood &amp;amp; Underwood[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Underwood &amp;amp; Underwood[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,601,445,136,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="32">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Franklin D. Roosevelt (von 1933 bis 1945)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Franklin D. Roosevelt.png</ImagefileFrage>
+                <ImagefileAntwort>Franklin D. Roosevelt.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://www.wikidata.org/wiki/Q109051040" class="extiw" title="d:Q109051040">&lt;span title="American photographer (1899–1982)">Leon Perskie&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>CC BY 2.0[https://creativecommons.org/licenses/by/2.0]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://www.wikidata.org/wiki/Q109051040" class="extiw" title="d:Q109051040">&lt;span title="American photographer (1899–1982)">Leon Perskie&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>CC BY 2.0[https://creativecommons.org/licenses/by/2.0]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,647,451,135,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="33">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Harry S. Truman (von 1945 bis 1953)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Harry S. Truman.png</ImagefileFrage>
+                <ImagefileAntwort>Harry S. Truman.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library.[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library.[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,608,448,173,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="34">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Dwight D. Eisenhower (von 1953 bis 1961)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Dwight D. Eisenhower.png</ImagefileFrage>
+                <ImagefileAntwort>Dwight D. Eisenhower.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>White House[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>White House[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,562,444,153,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="35">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>John F. Kennedy (von 1961 bis 1963)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>John F. Kennedy.png</ImagefileFrage>
+                <ImagefileAntwort>John F. Kennedy.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Cecil Stoughton, White House[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Cecil Stoughton, White House[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,579,446,209,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="36">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Lyndon B. Johnson (von 1963 bis 1969)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Lyndon B. Johnson.png</ImagefileFrage>
+                <ImagefileAntwort>Lyndon B. Johnson.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Arnold_Newman" class="extiw" title="w:en:Arnold Newman">&lt;span title="American photographer (1918–2006)">Arnold Newman&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Arnold_Newman" class="extiw" title="w:en:Arnold Newman">&lt;span title="American photographer (1918–2006)">Arnold Newman&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,541,340,161,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_leaning_on_chair,_color_cropped.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_leaning_on_chair,_color_cropped.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="37">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Richard Nixon (von 1969 bis 1974)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Richard Nixon.png</ImagefileFrage>
+                <ImagefileAntwort>Richard Nixon.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Oliver F. Atkins[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Oliver F. Atkins[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,565,445,130,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="38">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Gerald Ford (von 1974 bis 1977)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Gerald Ford.png</ImagefileFrage>
+                <ImagefileAntwort>Gerald Ford.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:David_Hume_Kennerly" class="extiw" title="w:en:David Hume Kennerly">&lt;span title="American photographer (born 1947)">David Hume Kennerly&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:David_Hume_Kennerly" class="extiw" title="w:en:David Hume Kennerly">&lt;span title="American photographer (born 1947)">David Hume Kennerly&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,560,453,131,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Gerald_Ford_presidential_portrait_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Gerald_Ford_presidential_portrait_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="39">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Jimmy Carter (von 1977 bis 1981)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Jimmy Carter.png</ImagefileFrage>
+                <ImagefileAntwort>Jimmy Carter.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Department of Defense. Department of the Navy. Naval Photographic Center[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Department of Defense. Department of the Navy. Naval Photographic Center[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>2,601,447,161,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="40">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Ronald Reagan (von 1981 bis 1989)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Ronald Reagan.png</ImagefileFrage>
+                <ImagefileAntwort>Ronald Reagan.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Michael_Evans_(photographer)" class="extiw" title="w:en:Michael Evans (photographer)">&lt;span title="American photographer (1944-2005)">Michael Evans&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Michael_Evans_(photographer)" class="extiw" title="w:en:Michael Evans (photographer)">&lt;span title="American photographer (1944-2005)">Michael Evans&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,565,449,119,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1981_presidential_portrait.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Ronald_Reagan_1981_presidential_portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="41">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>George H. W. Bush (von 1989 bis 1993)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>George H. W. Bush.png</ImagefileFrage>
+                <ImagefileAntwort>George H. W. Bush.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:David_Valdez_(photographer)" class="extiw" title="w:en:David Valdez (photographer)">&lt;span title="American photographer, the Chief Official White House Photographer from 1989 to 1993, during the presidency of George H. W. Bush (born 1949)">David Valdez&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:David_Valdez_(photographer)" class="extiw" title="w:en:David Valdez (photographer)">&lt;span title="American photographer, the Chief Official White House Photographer from 1989 to 1993, during the presidency of George H. W. Bush (born 1949)">David Valdez&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,589,447,164,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="42">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Bill Clinton (von 1993 bis 2001)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Bill Clinton.png</ImagefileFrage>
+                <ImagefileAntwort>Bill Clinton.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Bob McNeely, The White House&lt;sup id="cite_ref-1" class="reference">&lt;a href="#cite_note-1">&lt;span class="cite-bracket">[&lt;/span>1&lt;span class="cite-bracket">]&lt;/span>&lt;/a>&lt;/sup>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Bob McNeely, The White House&lt;sup id="cite_ref-1" class="reference">&lt;a href="#cite_note-1">&lt;span class="cite-bracket">[&lt;/span>1&lt;span class="cite-bracket">]&lt;/span>&lt;/a>&lt;/sup>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>-1,587,448,121,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="43">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>George W. Bush (von 2001 bis 2009)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>George W. Bush.png</ImagefileFrage>
+                <ImagefileAntwort>George W. Bush.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Eric_Draper" class="extiw" title="w:en:Eric Draper">&lt;span title="American photographer">Eric Draper&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Eric_Draper" class="extiw" title="w:en:Eric Draper">&lt;span title="American photographer">Eric Draper&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,595,447,160,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="44">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Barack Obama (von 2009 bis 2017)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Barack Obama.png</ImagefileFrage>
+                <ImagefileAntwort>Barack Obama.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>Pete Souza[https://en.wikipedia.org/wiki/Pete_Souza]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>Pete Souza[https://en.wikipedia.org/wiki/Pete_Souza]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,561,448,181,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="45">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Donald Trump (von 2017 bis 2021)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Donald Trump.png</ImagefileFrage>
+                <ImagefileAntwort>Donald Trump.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Daniel_Torok" class="extiw" title="w:en:Daniel Torok">&lt;span title="American photographer">Daniel Torok&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Daniel_Torok" class="extiw" title="w:en:Daniel Torok">&lt;span title="American photographer">Daniel Torok&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,565,444,216,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="46">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Joe Biden (von 2021 bis 2025)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Joe Biden.png</ImagefileFrage>
+                <ImagefileAntwort>Joe Biden.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Adam_Schultz" class="extiw" title="w:en:Adam Schultz">&lt;span title="American photographer">Adam Schultz&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Adam_Schultz" class="extiw" title="w:en:Adam Schultz">&lt;span title="American photographer">Adam Schultz&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>1,563,446,303,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+            <Übung nummer="47">
+                <FrageSubjekt></FrageSubjekt>
+                <AntwortSubjekt>Donald Trump von 20.01.2025 (Amtierend)</AntwortSubjekt>
+                <SubjektPrefixFrage></SubjektPrefixFrage>
+                <SubjektPrefixAntwort></SubjektPrefixAntwort>
+                <ImagefileFrage>Donald Trump.png</ImagefileFrage>
+                <ImagefileAntwort>Donald Trump.png</ImagefileAntwort>
+                <InfoURLFrage></InfoURLFrage>
+                <InfoURLAntwort></InfoURLAntwort>
+                <ImageFrageAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Daniel_Torok" class="extiw" title="w:en:Daniel Torok">&lt;span title="American photographer">Daniel Torok&lt;/span>&lt;/a>&lt;/bdi>[]</ImageFrageAuthor>
+                <ImageFrageLizenz>Public domain[]</ImageFrageLizenz>
+                <ImageAntwortAuthor>&lt;bdi>&lt;a href="https://en.wikipedia.org/wiki/en:Daniel_Torok" class="extiw" title="w:en:Daniel Torok">&lt;span title="American photographer">Daniel Torok&lt;/span>&lt;/a>&lt;/bdi>[]</ImageAntwortAuthor>
+                <ImageAntwortLizenz>Public domain[]</ImageAntwortLizenz>
+                <WikiPageFraVers></WikiPageFraVers>
+                <WikiPageAntVers></WikiPageAntVers>
+                <ExcludeAereaFra>0,564,446,219,0,black,1</ExcludeAereaFra>
+                <ExcludeAereaAnt></ExcludeAereaAnt>
+                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg</ImageFrageBildDescription>
+                <ImageAntwortBildDescription>https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg</ImageAntwortBildDescription>
+                <ImageFrageUrl></ImageFrageUrl>
+                <ImageAntwortUrl></ImageAntwortUrl>
+                <ArrowDescFra></ArrowDescFra>
+                <ArrowDescAnt></ArrowDescAnt>
+            </Übung>
+        </MainÜbungsliste>
+    </Übungen>
+</Daten>
