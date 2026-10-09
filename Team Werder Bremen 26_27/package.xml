@@ -437,30 +437,6 @@
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
             <Übung nummer="19">
-                <FrageSubjekt>Dawid Kownacki (29)</FrageSubjekt>
-                <AntwortSubjekt>21</AntwortSubjekt>
-                <SubjektPrefixFrage></SubjektPrefixFrage>
-                <SubjektPrefixAntwort></SubjektPrefixAntwort>
-                <ImagefileFrage>Dawid Kownacki (29).png</ImagefileFrage>
-                <ImagefileAntwort></ImagefileAntwort>
-                <InfoURLFrage>https://de.wikipedia.org/wiki/Dawid_Kownacki</InfoURLFrage>
-                <InfoURLAntwort></InfoURLAntwort>
-                <ImageFrageAuthor>Министерство спорта Республики Татарстан[]</ImageFrageAuthor>
-                <ImageFrageLizenz>CC BY 4.0[https://creativecommons.org/licenses/by/4.0]</ImageFrageLizenz>
-                <ImageAntwortAuthor></ImageAntwortAuthor>
-                <ImageAntwortLizenz></ImageAntwortLizenz>
-                <WikiPageFraVers></WikiPageFraVers>
-                <WikiPageAntVers></WikiPageAntVers>
-                <ExcludeAereaFra></ExcludeAereaFra>
-                <ExcludeAereaAnt></ExcludeAereaAnt>
-                <ImageFrageBildDescription>https://commons.wikimedia.org/wiki/File:Poland_vs_Colombia_2018_World_Cup_33_(cropped).jpg</ImageFrageBildDescription>
-                <ImageAntwortBildDescription></ImageAntwortBildDescription>
-                <ImageFrageUrl></ImageFrageUrl>
-                <ImageAntwortUrl></ImageAntwortUrl>
-                <ArrowDescFra></ArrowDescFra>
-                <ArrowDescAnt></ArrowDescAnt>
-            </Übung>
-            <Übung nummer="20">
                 <FrageSubjekt>Dariusz Stalmach (20)</FrageSubjekt>
                 <AntwortSubjekt>23</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -484,7 +460,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="21">
+            <Übung nummer="20">
                 <FrageSubjekt>Markus Kolke (36)</FrageSubjekt>
                 <AntwortSubjekt>25</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -508,7 +484,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="22">
+            <Übung nummer="21">
                 <FrageSubjekt>Cedric Itten (29)</FrageSubjekt>
                 <AntwortSubjekt>26</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -532,7 +508,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="23">
+            <Übung nummer="22">
                 <FrageSubjekt>Felix Agu (26)</FrageSubjekt>
                 <AntwortSubjekt>27</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -556,7 +532,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="24">
+            <Übung nummer="23">
                 <FrageSubjekt>Skelly Alvero (24)</FrageSubjekt>
                 <AntwortSubjekt>28</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -580,7 +556,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="25">
+            <Übung nummer="24">
                 <FrageSubjekt>Salim Musah (20)</FrageSubjekt>
                 <AntwortSubjekt>29</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -604,7 +580,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="26">
+            <Übung nummer="25">
                 <FrageSubjekt>Alexander Schlager (30)</FrageSubjekt>
                 <AntwortSubjekt>30</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -628,7 +604,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="27">
+            <Übung nummer="26">
                 <FrageSubjekt>Marco Friedl (28)</FrageSubjekt>
                 <AntwortSubjekt>32</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -652,7 +628,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="28">
+            <Übung nummer="27">
                 <FrageSubjekt>Mick Schmetgens (19)</FrageSubjekt>
                 <AntwortSubjekt>33</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -676,7 +652,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="29">
+            <Übung nummer="28">
                 <FrageSubjekt>Stefan Smarkalev (19)</FrageSubjekt>
                 <AntwortSubjekt>37</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -700,7 +676,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="30">
+            <Übung nummer="29">
                 <FrageSubjekt>Paul Erevbenagie (19)</FrageSubjekt>
                 <AntwortSubjekt>38</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -724,7 +700,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="31">
+            <Übung nummer="30">
                 <FrageSubjekt>Youri Regeer (23)</FrageSubjekt>
                 <AntwortSubjekt>44</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -748,7 +724,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="32">
+            <Übung nummer="31">
                 <FrageSubjekt>Darwin Soylu (34)</FrageSubjekt>
                 <AntwortSubjekt>34</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
@@ -772,7 +748,7 @@
                 <ArrowDescFra></ArrowDescFra>
                 <ArrowDescAnt></ArrowDescAnt>
             </Übung>
-            <Übung nummer="33">
+            <Übung nummer="32">
                 <FrageSubjekt>Daniel Thioune</FrageSubjekt>
                 <AntwortSubjekt>Trainer</AntwortSubjekt>
                 <SubjektPrefixFrage></SubjektPrefixFrage>
